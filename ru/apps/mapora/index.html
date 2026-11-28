@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mapora: Карта путешествий</title>
-  <meta name="description" content="Отмечай на 3D-глобусе все страны, где ты был, импортируй поездки из фото, отслеживай города и регионы и играй в географические игры каждый день." />
+  <meta name="description" content="Отмечай на 3D-глобусе все страны, где ты был, импортируй поездки из фото, отслеживай города и регионы и играй в географические игры каждый день. Для iPhone и Android." />
   <link rel="canonical" href="https://kreatimont.com/ru/apps/mapora/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/mapora/" />
@@ -46,10 +46,10 @@
         "url": "https://kreatimont.com/ru/apps/mapora/",
         "description": "Карта всех стран, где ты был, с импортом поездок из фото, регионами и ежедневными играми по географии.",
         "applicationCategory": "EducationalApplication",
-        "operatingSystem": "iOS",
+        "operatingSystem": "iOS, Android",
         "image": "/assets/images/apps/mapora.webp?v=2",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "downloadUrl": "https://apps.apple.com/app/mapora/id6746750763",
+        "downloadUrl": ["https://apps.apple.com/app/mapora/id6746750763", "https://play.google.com/store/apps/details?id=io.kreatimont.android.mapora"],
         "inLanguage": "ru",
         "author": { "@id": "https://kreatimont.com/#person" }
       },
@@ -106,9 +106,13 @@
         <div class="app-hero-meta">
           <h1>Mapora</h1>
           <p class="app-hero-subtitle">Закрась на карте все страны, где ты был, а остальной мир изучай в играх.</p>
+          <p class="text-secondary" style="margin-bottom: 16px;">Для iPhone и Android. В версии для Android есть карта путешествий, импорт из фото, медали и атлас, и она бесплатна. Игры, общие карты и Mapora Pro пока есть только на iPhone.</p>
           <div class="app-badges">
             <a href="https://apps.apple.com/app/mapora/id6746750763" target="_blank" rel="noopener">
               <img src="/assets/images/badges/app-store-ru.svg" alt="Загрузите в App Store" height="48" />
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=io.kreatimont.android.mapora" target="_blank" rel="noopener">
+              <img src="/assets/images/badges/google-play-ru.svg" alt="Доступно в Google Play" height="48" />
             </a>
           </div>
         </div>
@@ -152,7 +156,7 @@
         <div class="feature-card">
           <div class="feature-icon">📸</div>
           <p class="feature-title">Импорт из фото</p>
-          <p class="feature-desc">Mapora читает геометки фото прямо на iPhone и находит страны и города, где ты был, вместе с датами. Ничего не загружается, и ничего не добавляется без твоего «да».</p>
+          <p class="feature-desc">Mapora читает геометки фото прямо на телефоне и находит страны и города, где ты был, вместе с датами. Ничего не загружается, и ничего не добавляется без твоего «да».</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">📍</div>
@@ -162,7 +166,7 @@
         <div class="feature-card">
           <div class="feature-icon">🎮</div>
           <p class="feature-title">9 игр по географии</p>
-          <p class="feature-desc">Флаги, столицы, контуры стран, «Где я?» с панорамами 360°, «Больше или меньше», Битва городов, Пары 4×4, часовые пояса и другие. А ещё ежедневный челлендж, серии, XP и достижения.</p>
+          <p class="feature-desc">Флаги, столицы, контуры стран, «Где я?» с панорамами 360°, «Больше или меньше», Битва городов, Пары 4×4, часовые пояса и другие. А ещё ежедневный челлендж, серии, XP и достижения. На iPhone.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🏅</div>
@@ -172,7 +176,7 @@
         <div class="feature-card">
           <div class="feature-icon">📖</div>
           <p class="feature-title">Атлас мира</p>
-          <p class="feature-desc">Все страны мира: флаг, столица, население, регион, фото и карты. Создавай свои карты и делись ими с друзьями по QR-коду.</p>
+          <p class="feature-desc">Все страны мира: флаг, столица, население, регион, фото и карты. На iPhone можно создавать свои карты и делиться ими с друзьями по QR-коду.</p>
         </div>
       </div>
     </div>
@@ -196,7 +200,7 @@
     <div class="container">
       <p class="section-label">Mapora Pro</p>
       <h2 class="section-title">Начать можно бесплатно</h2>
-      <p class="section-subtitle">Страны, игры и атлас бесплатны. Mapora Pro — подписка по желанию: неограниченное число городов, импорт всех городов из фото сразу и неограниченные общие карты.</p>
+      <p class="section-subtitle">Страны, игры и атлас бесплатны. На iPhone Mapora Pro — подписка по желанию: неограниченное число городов, импорт всех городов из фото сразу и неограниченные общие карты. Версия для Android бесплатна и без подписки.</p>
     </div>
   </section>
 
@@ -213,6 +217,9 @@
         <span class="tech-pill">PhotoKit</span>
         <span class="tech-pill">RevenueCat</span>
         <span class="tech-pill">Firebase</span>
+        <span class="tech-pill">Kotlin</span>
+        <span class="tech-pill">Jetpack Compose</span>
+        <span class="tech-pill">Google Maps</span>
       </div>
     </div>
   </section>
@@ -220,8 +227,8 @@
   <section>
     <div class="container">
       <p class="section-label">Конфиденциальность</p>
-      <h2 class="section-title">Твои поездки остаются на iPhone</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">Без аккаунта. Фото проверяются на устройстве и никуда не загружаются, а твоя карта хранится на iPhone. Mapora использует анонимную аналитику и отчёты о сбоях, чтобы улучшать приложение.</p>
+      <h2 class="section-title">Твои поездки остаются на телефоне</h2>
+      <p class="section-subtitle" style="margin-bottom: 24px;">Без аккаунта. Фото проверяются на устройстве и никуда не загружаются, а твоя карта хранится на телефоне. Mapora использует анонимную аналитику и отчёты о сбоях, чтобы улучшать приложение.</p>
       <a href="privacy.html" class="btn btn-secondary">Политика конфиденциальности</a>
     </div>
   </section>
