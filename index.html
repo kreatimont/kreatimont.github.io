@@ -40,6 +40,7 @@
   <meta name="apple-mobile-web-app-title" content="Kreatimont" />
   <link rel="preload" href="/assets/images/sprite.svg" as="image" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/home.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,7 +62,7 @@
           "https://instagram.com/kreatimont"
         ],
         "knowsAbout": ["Swift", "Kotlin", "iOS Development", "Android Development", "SwiftUI", "Jetpack Compose", "UI/UX Design", "Mobile App Development"],
-        "email": "nadtoka.alexandr@gmail.com"
+        "email": "nadtoka.o.work@gmail.com"
       },
       {
         "@type": "WebSite",
@@ -92,7 +93,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- Nav -->
@@ -116,186 +117,128 @@
   <a id="main-content" tabindex="-1"></a>
 
   <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <p class="hero-eyebrow">iOS &amp; Android Developer</p>
-      <h1>Building apps people<br>love to use.</h1>
-      <p class="hero-sub">
-        Hi, I'm Alexandr Nadtoka — a mobile developer building native
-        apps for iOS and Android with a passion for great UI/UX.
-      </p>
-      <div class="hero-cta">
-        <a href="#apps" class="btn btn-primary">View My Apps</a>
-        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+  <section class="home-hero">
+    <div class="container home-hero-inner">
+      <div>
+        <h1>Hi, I'm Alex.</h1>
+        <p class="home-hero-sub">Independent software developer, making mobile apps: an appointments diary, a travel tracker, games and more.</p>
+        <div class="hero-cta">
+          <a href="#apps" class="btn btn-primary">See the apps</a>
+          <a href="#contact" class="btn btn-secondary">Say hi</a>
+        </div>
       </div>
+      <nav class="home-screen" aria-label="My apps">
+        <a href="apps/my-clients/" style="--i:0"><span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="" width="256" height="256" decoding="async" /></span>My Clients</a>
+        <a href="apps/symbols/" style="--i:1"><span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="" width="256" height="256" decoding="async" /></span>Symbols</a>
+        <a href="apps/city-transport/" style="--i:2"><span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="" width="256" height="256" decoding="async" /></span>Transport</a>
+        <a href="apps/sciopero/" style="--i:3"><span class="app-card-icon"><img src="/assets/images/apps/sciopero.webp" alt="" width="256" height="256" decoding="async" /></span>Sciopero</a>
+        <a href="apps/mapora/" style="--i:4"><span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="" width="256" height="256" decoding="async" /></span>Mapora</a>
+        <a href="apps/teso/" style="--i:5"><span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="" width="256" height="256" decoding="async" /></span>Teso</a>
+        <a href="apps/cosmos-pic/" style="--i:6"><span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="" width="256" height="256" decoding="async" /></span>Cosmos Pic</a>
+        <a href="apps/drevo/" style="--i:7"><span class="app-card-icon"><img src="/assets/images/apps/drevo.webp" alt="" width="256" height="256" decoding="async" /></span>Drevo</a>
+      </nav>
     </div>
   </section>
 
   <!-- Apps -->
   <section id="apps">
     <div class="container">
-      <p class="section-label">Apps</p>
-      <h2 class="section-title">My Apps</h2>
-      <p class="section-subtitle">Native mobile apps designed for real people.</p>
+      <h2>The apps</h2>
+      <p class="home-lede">All free to download. Tap one to find out more.</p>
+      <div class="home-apps">
 
-      <div class="apps-grid">
-
-        <!-- My Clients -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/my-clients.webp" alt="My Clients icon" width="256" height="256" decoding="async" />
-          </div>
+        <article class="home-app" style="--tint:#0080f6">
+          <span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="My Clients icon" width="256" height="256" decoding="async" /></span>
           <div>
-            <p class="app-card-name">My Clients</p>
-            <p class="app-card-tagline">Appointments, clients, income and expenses — in one simple app.</p>
+            <h3 class="home-app-name"><a href="apps/my-clients/">My Clients</a></h3>
+            <p class="home-app-tagline">Appointments, clients, income and expenses — in one simple app.</p>
+            <p class="home-app-meta">
+              <span>iOS &amp; Android</span>
+              <a href="https://myclients.work" target="_blank" rel="noopener">Website ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Business</span>
-            <span class="tag">Free</span>
-            <span class="tag">iOS &amp; Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="apps/my-clients/" class="btn btn-primary btn-sm">View App</a>
-            <a href="https://myclients.work" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Website ↗</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Symbols -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/symbols.webp" alt="Symbols icon" width="256" height="256" decoding="async" />
-          </div>
+        <article class="home-app" style="--tint:#f37421">
+          <span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="Symbols icon" width="256" height="256" decoding="async" /></span>
           <div>
-            <p class="app-card-name">Symbols Keyboard &amp; Fancy Fonts</p>
-            <p class="app-card-tagline">Fancy fonts, kaomoji and every Unicode symbol, one tap to copy.</p>
+            <h3 class="home-app-name"><a href="apps/symbols/">Symbols Keyboard &amp; Fancy Fonts</a></h3>
+            <p class="home-app-tagline">Fancy fonts, kaomoji and every Unicode symbol, one tap to copy.</p>
+            <p class="home-app-meta">
+              <span>iOS, Mac &amp; Android</span>
+              <a href="https://symbols-keyboard.app" target="_blank" rel="noopener">Website ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Utilities</span>
-            <span class="tag">Free</span>
-            <span class="tag">iOS, Mac &amp; Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="apps/symbols/" class="btn btn-primary btn-sm">View App</a>
-            <a href="https://symbols-keyboard.app" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Website ↗</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- City Transport -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/city-transport.webp" alt="City Transport icon" width="256" height="256" decoding="async" />
-          </div>
+        <article class="home-app" style="--tint:#2b52a8">
+          <span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="City Transport icon" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">City Transport</p>
-            <p class="app-card-tagline">Real-time GPS tracking for transit across 70+ cities in 15 European countries.</p>
+            <h3 class="home-app-name"><a href="apps/city-transport/">City Transport</a></h3>
+            <p class="home-app-tagline">Real-time GPS tracking for transit across 70+ cities in 15 European countries.</p>
+            <p class="home-app-meta">
+              <span>iOS &amp; Android</span>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Navigation</span>
-            <span class="tag">Free</span>
-            <span class="tag">iOS &amp; Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="apps/city-transport/" class="btn btn-primary btn-sm">View App</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Oggi Sciopero -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/sciopero.webp" alt="Oggi Sciopero icon" width="256" height="256" decoding="async" loading="lazy" />
-          </div>
+        <article class="home-app" style="--tint:#a74246">
+          <span class="app-card-icon"><img src="/assets/images/apps/sciopero.webp" alt="Sciopero icon" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">Oggi Sciopero</p>
-            <p class="app-card-tagline">Is there a strike today? Train, metro and bus strikes in Italy, with guaranteed service hours and reminders.</p>
+            <h3 class="home-app-name"><a href="apps/sciopero/">Oggi Sciopero</a></h3>
+            <p class="home-app-tagline">Is there a strike today? Train, metro and bus strikes in Italy, with guaranteed service hours and reminders.</p>
+            <p class="home-app-meta">
+              <span>iOS &amp; Android</span>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Travel</span>
-            <span class="tag">Free</span>
-            <span class="tag">iOS &amp; Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="apps/sciopero/" class="btn btn-primary btn-sm">View App</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Mapora -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/mapora.webp?v=2" alt="Mapora icon" width="256" height="256" decoding="async" loading="lazy" />
-          </div>
+        <article class="home-app" style="--tint:#3f9a7c">
+          <span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="Mapora icon" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">Mapora: Travel Map &amp; Tracker</p>
-            <p class="app-card-tagline">Light up the countries you've visited on a 3D globe, import trips from your photos and play daily geography games.</p>
+            <h3 class="home-app-name"><a href="apps/mapora/">Mapora: Travel Map &amp; Tracker</a></h3>
+            <p class="home-app-tagline">Light up the countries you've visited on a 3D globe, import trips from your photos and play daily geography games.</p>
+            <p class="home-app-meta">
+              <span>iOS &amp; Android</span>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Education</span>
-            <span class="tag">Free</span>
-            <span class="tag">iOS &amp; Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="apps/mapora/" class="btn btn-primary btn-sm">View App</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Teso: Couples Games -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/teso.webp" alt="Teso icon" width="256" height="256" decoding="async" loading="lazy" />
-          </div>
+        <article class="home-app" style="--tint:#a33d59">
+          <span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="Teso icon" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">Teso: Couples Games</p>
-            <p class="app-card-tagline">Private games for two, for every mood. No account needed, and your play history stays on your phone.</p>
+            <h3 class="home-app-name"><a href="apps/teso/">Teso: Couples Games</a></h3>
+            <p class="home-app-tagline">Private games for two, for every mood. No account needed, and your play history stays on your phone.</p>
+            <p class="home-app-meta">
+              <span>iOS</span>
+              <a href="https://apps.apple.com/app/id6758556545" target="_blank" rel="noopener">App Store ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Lifestyle</span>
-            <span class="tag">Free</span>
-            <span class="tag">iOS</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="apps/teso/" class="btn btn-primary btn-sm">View App</a>
-            <a href="https://apps.apple.com/app/id6758556545" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">App Store</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Cosmos Pic -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/cosmos-pic.webp" alt="Cosmos Pic icon" width="256" height="256" decoding="async" loading="lazy" />
-          </div>
+        <article class="home-app" style="--tint:#5b6178">
+          <span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="Cosmos Pic icon" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">Cosmos Pic</p>
-            <p class="app-card-tagline">Pick any date since 1995 and see the space photo taken that day, with the story behind it.</p>
+            <h3 class="home-app-name"><a href="apps/cosmos-pic/">Cosmos Pic</a></h3>
+            <p class="home-app-tagline">Pick any date since 1995 and see the space photo taken that day, with the story behind it.</p>
+            <p class="home-app-meta">
+              <span>iOS</span>
+              <a href="https://apps.apple.com/app/id1541492945" target="_blank" rel="noopener">App Store ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Entertainment</span>
-            <span class="tag">Free</span>
-            <span class="tag">iOS</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="apps/cosmos-pic/" class="btn btn-primary btn-sm">View App</a>
-            <a href="https://apps.apple.com/app/id1541492945" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">App Store</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Drevo -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/drevo.webp" alt="Drevo icon" width="256" height="256" decoding="async" loading="lazy" />
-          </div>
+        <article class="home-app" style="--tint:#c4673d">
+          <span class="app-card-icon"><img src="/assets/images/apps/drevo.webp" alt="Drevo icon" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">Drevo: Family Tree &amp; Album</p>
-            <p class="app-card-tagline">Keep your family's tree, old photos and voices together in one private album.</p>
+            <h3 class="home-app-name"><a href="apps/drevo/">Drevo: Family Tree &amp; Album</a></h3>
+            <p class="home-app-tagline">Keep your family's tree, old photos and voices together in one private album.</p>
+            <p class="home-app-meta">
+              <span>iOS</span>
+              <a href="https://apps.apple.com/app/drevo-family-tree-album/id6827981056" target="_blank" rel="noopener">App Store ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Reference</span>
-            <span class="tag">Free</span>
-            <span class="tag">iOS</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="apps/drevo/" class="btn btn-primary btn-sm">View App</a>
-            <a href="https://apps.apple.com/app/drevo-family-tree-album/id6827981056" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">App Store</a>
-          </div>
-        </div>
+        </article>
 
       </div>
     </div>
@@ -303,78 +246,53 @@
 
   <!-- About -->
   <section id="about">
-    <div class="container">
-      <p class="section-label">About</p>
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I build native apps for iOS and Android with a strong focus on UI/UX.
-            Every detail matters — from smooth animations to intuitive navigation —
-            because great software should feel effortless.
-          </p>
-          <p>
-            My apps cover education, productivity, and creative tools.
-            I enjoy blending playful interactivity with real utility,
-            making complex things feel simple.
-          </p>
-          <p>
-            When I'm not coding, I'm exploring new places, which is probably why geography
-            keeps showing up in my apps.
-          </p>
-        </div>
-        <div class="about-stats">
-          <div class="stat-card">
-            <div class="stat-value">iOS</div>
-            <div class="stat-label">Swift &amp; SwiftUI</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value">Android</div>
-            <div class="stat-label">Kotlin &amp; Compose</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value">UI/UX</div>
-            <div class="stat-label">Design-First Approach</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value">6</div>
-            <div class="stat-label">Apps Live</div>
-          </div>
-        </div>
+    <div class="container home-about">
+      <div class="home-about-text">
+        <h2>A bit about me</h2>
+        <p>I've been making mobile apps since 2017. I started on Android, spent years on native iOS, and now build for both.</p>
+        <p>I care about the small stuff: smooth animations, navigation that makes sense, buttons right where your thumb expects them.</p>
+        <p>When I'm not coding I'm out exploring new places, which is probably why maps and geography keep sneaking into my apps.</p>
       </div>
+      <aside class="home-note">
+        <h3>Right now</h3>
+        <p>Working on my own apps full-time since December 2026.</p>
+        <ul>
+          <li>Swift</li>
+          <li>SwiftUI</li>
+          <li>Kotlin</li>
+          <li>Jetpack Compose</li>
+        </ul>
+        <a href="/experience.html">My work history</a>
+      </aside>
     </div>
   </section>
 
   <!-- Contact -->
   <section id="contact">
     <div class="container">
-      <p class="section-label">Contact</p>
-      <h2 class="section-title">Find Me Online</h2>
-      <p class="section-subtitle">I'm always happy to connect — reach out on any of these platforms.</p>
+      <h2>Say hi</h2>
+      <p class="home-lede">Got a question about an app, an idea, or just want to chat? Email me or find me here.</p>
+      <a class="home-email" href="mailto:nadtoka.o.work@gmail.com">nadtoka.o.work@gmail.com</a>
       <div class="social-links">
         <a class="social-link" href="https://apps.apple.com/developer/id1445904985" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#appstore"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#appstore"/></svg>
           App Store
         </a>
         <a class="social-link" href="https://t.me/kreatimont" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#telegram"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#telegram"/></svg>
           Telegram
         </a>
         <a class="social-link" href="https://github.com/kreatimont" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#github"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#github"/></svg>
           GitHub
         </a>
         <a class="social-link" href="https://www.linkedin.com/in/alexandr-nadtoka-172746115/" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#linkedin"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#linkedin"/></svg>
           LinkedIn
         </a>
         <a class="social-link" href="https://instagram.com/kreatimont" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#instagram"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#instagram"/></svg>
           Instagram
-        </a>
-        <a class="social-link" href="mailto:nadtoka.alexandr@gmail.com">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#email"/></svg>
-          Email
         </a>
       </div>
     </div>
@@ -383,7 +301,7 @@
   <!-- Footer -->
   <footer>
     <div class="footer-inner">
-      <span>&copy; 2026 Alexandr Nadtoka. All rights reserved.</span>
+      <span>&copy; 2026 Alexandr Nadtoka</span>
     </div>
   </footer>
 

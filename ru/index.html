@@ -40,6 +40,7 @@
   <meta name="apple-mobile-web-app-title" content="Kreatimont" />
   <link rel="preload" href="/assets/images/sprite.svg" as="image" type="image/svg+xml" />
   <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/home.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,7 +62,7 @@
           "https://instagram.com/kreatimont"
         ],
         "knowsAbout": ["Swift", "Kotlin", "iOS Development", "Android Development", "SwiftUI", "Jetpack Compose", "UI/UX Design", "Mobile App Development"],
-        "email": "nadtoka.alexandr@gmail.com"
+        "email": "nadtoka.o.work@gmail.com"
       },
       {
         "@type": "WebSite",
@@ -90,7 +91,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- Nav -->
@@ -114,147 +115,103 @@
   <a id="main-content" tabindex="-1"></a>
 
   <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <p class="hero-eyebrow">iOS &amp; Android разработчик</p>
-      <h1>Создаю приложения,<br>которыми любят пользоваться.</h1>
-      <p class="hero-sub">
-        Привет, я Александр Надтока — мобильный разработчик нативных
-        приложений для iOS и Android с фокусом на UI/UX.
-      </p>
-      <div class="hero-cta">
-        <a href="#apps" class="btn btn-primary">Мои приложения</a>
-        <a href="#contact" class="btn btn-secondary">Связаться</a>
+  <section class="home-hero">
+    <div class="container home-hero-inner">
+      <div>
+        <h1>Привет, я Александр.</h1>
+        <p class="home-hero-sub">Независимый разработчик, делаю мобильные приложения: дневник записей, трекер путешествий, игры и не только.</p>
+        <div class="hero-cta">
+          <a href="#apps" class="btn btn-primary">Смотреть приложения</a>
+          <a href="#contact" class="btn btn-secondary">Написать мне</a>
+        </div>
       </div>
+      <nav class="home-screen" aria-label="Мои приложения">
+        <a href="/ru/apps/my-clients/" style="--i:0"><span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="" width="256" height="256" decoding="async" /></span>My Clients</a>
+        <a href="/ru/apps/symbols/" style="--i:1"><span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="" width="256" height="256" decoding="async" /></span>Symbols</a>
+        <a href="/ru/apps/city-transport/" style="--i:2"><span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="" width="256" height="256" decoding="async" /></span>Transport</a>
+        <a href="/ru/apps/mapora/" style="--i:3"><span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="" width="256" height="256" decoding="async" /></span>Mapora</a>
+        <a href="/apps/teso/" style="--i:4"><span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="" width="256" height="256" decoding="async" /></span>Teso</a>
+        <a href="/ru/apps/cosmos-pic/" style="--i:5"><span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="" width="256" height="256" decoding="async" /></span>Cosmos Pic</a>
+      </nav>
     </div>
   </section>
 
   <!-- Apps -->
   <section id="apps">
     <div class="container">
-      <p class="section-label">Приложения</p>
-      <h2 class="section-title">Мои приложения</h2>
-      <p class="section-subtitle">Нативные мобильные приложения для реальных людей.</p>
+      <h2>Мои приложения</h2>
+      <p class="home-lede">Все бесплатные. Нажми на любое, чтобы узнать больше.</p>
+      <div class="home-apps">
 
-      <div class="apps-grid">
-
-        <!-- My Clients -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/my-clients.webp" alt="Иконка My Clients" width="256" height="256" decoding="async" />
-          </div>
+        <article class="home-app" style="--tint:#0080f6">
+          <span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="Иконка My Clients" width="256" height="256" decoding="async" /></span>
           <div>
-            <p class="app-card-name">My Clients</p>
-            <p class="app-card-tagline">Записи, клиенты, доход и расходы — в одном простом приложении.</p>
+            <h3 class="home-app-name"><a href="/ru/apps/my-clients/">My Clients</a></h3>
+            <p class="home-app-tagline">Записи, клиенты, доход и расходы — в одном простом приложении.</p>
+            <p class="home-app-meta">
+              <span>iOS и Android</span>
+              <a href="https://myclients.work/ru/" target="_blank" rel="noopener">Сайт ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Бизнес</span>
-            <span class="tag">Бесплатно</span>
-            <span class="tag">iOS &amp; Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="/ru/apps/my-clients/" class="btn btn-primary btn-sm">Подробнее</a>
-            <a href="https://myclients.work/ru/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Сайт ↗</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Symbols -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/symbols.webp" alt="Иконка Symbols" width="256" height="256" decoding="async" />
-          </div>
+        <article class="home-app" style="--tint:#f37421">
+          <span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="Иконка Symbols" width="256" height="256" decoding="async" /></span>
           <div>
-            <p class="app-card-name">Symbols: шрифты и клавиатура</p>
-            <p class="app-card-tagline">Красивые шрифты, каомодзи и любой символ Юникода — в одно касание.</p>
+            <h3 class="home-app-name"><a href="/ru/apps/symbols/">Symbols: шрифты и клавиатура</a></h3>
+            <p class="home-app-tagline">Красивые шрифты, каомодзи и любой символ Юникода — в одно касание.</p>
+            <p class="home-app-meta">
+              <span>iOS, Mac и Android</span>
+              <a href="https://symbols-keyboard.app" target="_blank" rel="noopener">Сайт ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Утилиты</span>
-            <span class="tag">Бесплатно</span>
-            <span class="tag">iOS, Mac и Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="/ru/apps/symbols/" class="btn btn-primary btn-sm">Подробнее</a>
-            <a href="https://symbols-keyboard.app" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Сайт ↗</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- City Transport -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/city-transport.webp" alt="Иконка City Transport" width="256" height="256" decoding="async" />
-          </div>
+        <article class="home-app" style="--tint:#2b52a8">
+          <span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="Иконка City Transport" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">City Transport</p>
-            <p class="app-card-tagline">GPS-трекинг транспорта в 70+ городах 15 стран Европы.</p>
+            <h3 class="home-app-name"><a href="/ru/apps/city-transport/">City Transport</a></h3>
+            <p class="home-app-tagline">GPS-трекинг транспорта в 70+ городах 15 стран Европы.</p>
+            <p class="home-app-meta">
+              <span>iOS и Android</span>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Навигация</span>
-            <span class="tag">Бесплатно</span>
-            <span class="tag">iOS и Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="/ru/apps/city-transport/" class="btn btn-primary btn-sm">Подробнее</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Mapora -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/mapora.webp?v=2" alt="Иконка Mapora" width="256" height="256" decoding="async" loading="lazy" />
-          </div>
+        <article class="home-app" style="--tint:#3f9a7c">
+          <span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="Иконка Mapora" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">Mapora: Карта путешествий</p>
-            <p class="app-card-tagline">Отмечай на 3D-глобусе страны, где ты был, импортируй поездки из фото и играй в ежедневные игры по географии.</p>
+            <h3 class="home-app-name"><a href="/ru/apps/mapora/">Mapora: Карта путешествий</a></h3>
+            <p class="home-app-tagline">Отмечай на 3D-глобусе страны, где ты был, импортируй поездки из фото и играй в ежедневные игры по географии.</p>
+            <p class="home-app-meta">
+              <span>iOS и Android</span>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Образование</span>
-            <span class="tag">Бесплатно</span>
-            <span class="tag">iOS и Android</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="/ru/apps/mapora/" class="btn btn-primary btn-sm">Подробнее</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Teso: Couples Games -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/teso.webp" alt="Иконка Teso" width="256" height="256" decoding="async" loading="lazy" />
-          </div>
+        <article class="home-app" style="--tint:#a33d59">
+          <span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="Иконка Teso" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">Teso: Couples Games</p>
-            <p class="app-card-tagline">Приватные игры для двоих на любое настроение. Без аккаунта, история игр остаётся на телефоне.</p>
+            <h3 class="home-app-name"><a href="/apps/teso/">Teso: Couples Games</a></h3>
+            <p class="home-app-tagline">Приватные игры для двоих на любое настроение. Без аккаунта, история игр остаётся на телефоне.</p>
+            <p class="home-app-meta">
+              <span>iOS</span>
+              <a href="https://apps.apple.com/app/id6758556545" target="_blank" rel="noopener">App Store ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Образ жизни</span>
-            <span class="tag">Бесплатно</span>
-            <span class="tag">iOS</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="/apps/teso/" class="btn btn-primary btn-sm">Подробнее</a>
-            <a href="https://apps.apple.com/app/id6758556545" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">App Store</a>
-          </div>
-        </div>
+        </article>
 
-        <!-- Cosmos Pic -->
-        <div class="app-card">
-          <div class="app-card-icon">
-            <img src="/assets/images/apps/cosmos-pic.webp" alt="Иконка Cosmos Pic" width="256" height="256" decoding="async" loading="lazy" />
-          </div>
+        <article class="home-app" style="--tint:#5b6178">
+          <span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="Иконка Cosmos Pic" width="256" height="256" decoding="async" loading="lazy" /></span>
           <div>
-            <p class="app-card-name">Cosmos Pic</p>
-            <p class="app-card-tagline">Выбери любую дату с 1995 года и посмотри космический снимок этого дня и историю за ним.</p>
+            <h3 class="home-app-name"><a href="/ru/apps/cosmos-pic/">Cosmos Pic</a></h3>
+            <p class="home-app-tagline">Выбери любую дату с 1995 года и посмотри космический снимок этого дня и историю за ним.</p>
+            <p class="home-app-meta">
+              <span>iOS</span>
+              <a href="https://apps.apple.com/app/id1541492945" target="_blank" rel="noopener">App Store ↗</a>
+            </p>
           </div>
-          <div class="app-card-tags">
-            <span class="tag">Развлечения</span>
-            <span class="tag">Бесплатно</span>
-            <span class="tag">iOS</span>
-          </div>
-          <div class="app-card-footer">
-            <a href="/ru/apps/cosmos-pic/" class="btn btn-primary btn-sm">Подробнее</a>
-            <a href="https://apps.apple.com/app/id1541492945" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">App Store</a>
-          </div>
-        </div>
+        </article>
 
       </div>
     </div>
@@ -262,78 +219,53 @@
 
   <!-- About -->
   <section id="about">
-    <div class="container">
-      <p class="section-label">Обо мне</p>
-      <h2 class="section-title">О себе</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            Я создаю нативные приложения для iOS и Android с сильным фокусом на UI/UX.
-            Каждая деталь важна — от плавных анимаций до интуитивной навигации —
-            потому что отличное ПО должно ощущаться естественно.
-          </p>
-          <p>
-            Мои приложения охватывают образование, продуктивность и творческие инструменты.
-            Я люблю совмещать интерактивность с реальной пользой,
-            делая сложные вещи простыми.
-          </p>
-          <p>
-            Когда не пишу код, исследую новые места — возможно, поэтому география
-            так часто появляется в моих приложениях.
-          </p>
-        </div>
-        <div class="about-stats">
-          <div class="stat-card">
-            <div class="stat-value">iOS</div>
-            <div class="stat-label">Swift &amp; SwiftUI</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value">Android</div>
-            <div class="stat-label">Kotlin &amp; Compose</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value">UI/UX</div>
-            <div class="stat-label">Дизайн в приоритете</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value">6</div>
-            <div class="stat-label">Приложений в сторах</div>
-          </div>
-        </div>
+    <div class="container home-about">
+      <div class="home-about-text">
+        <h2>Немного обо мне</h2>
+        <p>Делаю мобильные приложения с 2017 года. Начинал с Android, несколько лет писал нативно под iOS, а теперь делаю под обе платформы.</p>
+        <p>Люблю мелочи: плавные анимации, понятную навигацию, кнопки ровно там, где их ждёт большой палец.</p>
+        <p>Когда не пишу код, путешествую — наверное, поэтому карты и география всё время пробираются в мои приложения.</p>
       </div>
+      <aside class="home-note">
+        <h3>Сейчас</h3>
+        <p>С декабря 2026 года полностью занимаюсь своими приложениями.</p>
+        <ul>
+          <li>Swift</li>
+          <li>SwiftUI</li>
+          <li>Kotlin</li>
+          <li>Jetpack Compose</li>
+        </ul>
+        <a href="/ru/experience.html">Где я работал</a>
+      </aside>
     </div>
   </section>
 
   <!-- Contact -->
   <section id="contact">
     <div class="container">
-      <p class="section-label">Контакты</p>
-      <h2 class="section-title">Связаться со мной</h2>
-      <p class="section-subtitle">Всегда рад пообщаться — пишите на любой из этих платформ.</p>
+      <h2>Напиши мне</h2>
+      <p class="home-lede">Вопрос по приложению, идея или просто хочется поболтать? Пиши на почту или в соцсети.</p>
+      <a class="home-email" href="mailto:nadtoka.o.work@gmail.com">nadtoka.o.work@gmail.com</a>
       <div class="social-links">
         <a class="social-link" href="https://apps.apple.com/developer/id1445904985" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#appstore"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#appstore"/></svg>
           App Store
         </a>
         <a class="social-link" href="https://t.me/kreatimont" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#telegram"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#telegram"/></svg>
           Telegram
         </a>
         <a class="social-link" href="https://github.com/kreatimont" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#github"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#github"/></svg>
           GitHub
         </a>
         <a class="social-link" href="https://www.linkedin.com/in/alexandr-nadtoka-172746115/" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#linkedin"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#linkedin"/></svg>
           LinkedIn
         </a>
         <a class="social-link" href="https://instagram.com/kreatimont" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#instagram"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="/assets/images/sprite.svg#instagram"/></svg>
           Instagram
-        </a>
-        <a class="social-link" href="mailto:nadtoka.alexandr@gmail.com">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><use href="/assets/images/sprite.svg#email"/></svg>
-          Email
         </a>
       </div>
     </div>
@@ -342,7 +274,7 @@
   <!-- Footer -->
   <footer>
     <div class="footer-inner">
-      <span>&copy; 2026 Alexandr Nadtoka. Все права защищены.</span>
+      <span>&copy; 2026 Alexandr Nadtoka</span>
     </div>
   </footer>
 
