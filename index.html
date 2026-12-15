@@ -7,6 +7,7 @@
   <meta name="description" content="Mobile developer building native iOS and Android apps with a focus on great UI/UX — Mapora, Teso, City Transport, Cosmos Pic, Symbols, My Clients." />
   <link rel="canonical" href="https://kreatimont.com/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/" />
   <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/" />
   <!-- Open Graph -->
@@ -20,6 +21,7 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Alexandr Nadtoka — iOS & Android Developer" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <meta property="og:locale:alternate" content="ru_RU" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -33,7 +35,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -72,7 +74,7 @@
         "name": "Alexandr Nadtoka",
         "description": "Mobile developer building native iOS and Android apps with a focus on great UI/UX — Mapora, Teso, City Transport, Cosmos Pic, Symbols, My Clients.",
         "publisher": { "@id": "https://kreatimont.com/#person" },
-        "inLanguage": ["en", "ru"]
+        "inLanguage": ["en", "it", "ru"]
       },
       {
         "@type": "ItemList",
@@ -82,11 +84,11 @@
           { "@type": "ListItem", "position": 1, "url": "https://kreatimont.com/apps/my-clients/" },
           { "@type": "ListItem", "position": 2, "url": "https://kreatimont.com/apps/symbols/" },
           { "@type": "ListItem", "position": 3, "url": "https://kreatimont.com/apps/city-transport/" },
-          { "@type": "ListItem", "position": 4, "url": "https://kreatimont.com/apps/sciopero/" },
-          { "@type": "ListItem", "position": 5, "url": "https://kreatimont.com/apps/mapora/" },
-          { "@type": "ListItem", "position": 6, "url": "https://kreatimont.com/apps/teso/" },
-          { "@type": "ListItem", "position": 7, "url": "https://kreatimont.com/apps/cosmos-pic/" },
-          { "@type": "ListItem", "position": 8, "url": "https://kreatimont.com/apps/drevo/" }
+          { "@type": "ListItem", "position": 4, "url": "https://kreatimont.com/apps/mapora/" },
+          { "@type": "ListItem", "position": 5, "url": "https://kreatimont.com/apps/teso/" },
+          { "@type": "ListItem", "position": 6, "url": "https://kreatimont.com/apps/cosmos-pic/" },
+          { "@type": "ListItem", "position": 7, "url": "https://kreatimont.com/apps/drevo/" },
+          { "@type": "ListItem", "position": 8, "url": "https://kreatimont.com/apps/sciopero/" }
         ]
       }
     ]
@@ -111,7 +113,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="/experience.html">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="/ru/" class="lang-toggle">RU</a></li>
+        <li class="nav-langs"><a href="/it/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a><a href="/ru/" lang="ru" hreflang="ru" class="lang-toggle" title="Русский">RU</a></li>
       </ul>
     </div>
   </nav>
@@ -121,24 +123,14 @@
   <section class="home-hero">
     <div class="container home-hero-inner">
       <div>
-        <img class="home-avatar" src="/assets/images/alex-avatar.webp" alt="" width="192" height="192" decoding="async" />
         <h1>Hi, I'm Alex.</h1>
         <p class="home-hero-sub">Independent software developer, making mobile apps: an appointments diary, a travel tracker, games and more.</p>
         <div class="hero-cta">
           <a href="#apps" class="btn btn-primary">See the apps</a>
-          <a href="#contact" class="btn btn-secondary">Say hi</a>
+          <a href="#work" class="btn btn-secondary">Work with me</a>
         </div>
       </div>
-      <nav class="home-screen" aria-label="My apps">
-        <a href="apps/my-clients/" style="--i:0"><span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="" width="256" height="256" decoding="async" /></span>My Clients</a>
-        <a href="apps/symbols/" style="--i:1"><span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="" width="256" height="256" decoding="async" /></span>Symbols</a>
-        <a href="apps/city-transport/" style="--i:2"><span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="" width="256" height="256" decoding="async" /></span>Transport</a>
-        <a href="apps/sciopero/" style="--i:3"><span class="app-card-icon"><img src="/assets/images/apps/sciopero.webp" alt="" width="256" height="256" decoding="async" /></span>Sciopero</a>
-        <a href="apps/mapora/" style="--i:4"><span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="" width="256" height="256" decoding="async" /></span>Mapora</a>
-        <a href="apps/teso/" style="--i:5"><span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="" width="256" height="256" decoding="async" /></span>Teso</a>
-        <a href="apps/cosmos-pic/" style="--i:6"><span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="" width="256" height="256" decoding="async" /></span>Cosmos Pic</a>
-        <a href="apps/drevo/" style="--i:7"><span class="app-card-icon"><img src="/assets/images/apps/drevo.webp" alt="" width="256" height="256" decoding="async" /></span>Drevo</a>
-      </nav>
+      <img class="home-portrait" src="/assets/images/alex.webp" alt="Alex in a café, drinking from a white cup" width="720" height="900" fetchpriority="high" decoding="async" />
     </div>
   </section>
 
@@ -149,9 +141,9 @@
       <p class="home-lede">All free to download. Tap one to find out more.</p>
       <div class="home-apps">
 
-        <article class="home-app" style="--tint:#0080f6">
-          <span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="My Clients icon" width="256" height="256" decoding="async" /></span>
-          <div>
+        <article class="home-app home-app--wide" style="--tint:#0080f6">
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="My Clients icon" width="256" height="256" decoding="async" /></span>
             <h3 class="home-app-name"><a href="apps/my-clients/">My Clients</a></h3>
             <p class="home-app-tagline">Appointments, clients, income and expenses — in one simple app.</p>
             <p class="home-app-meta">
@@ -159,11 +151,16 @@
               <a href="https://myclients.work" target="_blank" rel="noopener">Website ↗</a>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/my-clients-screen-1.webp?v=2" alt="" width="540" height="1171" loading="lazy" decoding="async" />
+            <img src="/assets/images/apps/my-clients-screen-2.webp?v=2" alt="" width="540" height="1171" loading="lazy" decoding="async" />
+            <img src="/assets/images/apps/my-clients-screen-3.webp?v=2" alt="" width="540" height="1171" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#f37421">
-          <span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="Symbols icon" width="256" height="256" decoding="async" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="Symbols icon" width="256" height="256" decoding="async" /></span>
             <h3 class="home-app-name"><a href="apps/symbols/">Symbols Keyboard &amp; Fancy Fonts</a></h3>
             <p class="home-app-tagline">Fancy fonts, kaomoji and every Unicode symbol, one tap to copy.</p>
             <p class="home-app-meta">
@@ -171,44 +168,44 @@
               <a href="https://symbols-keyboard.app" target="_blank" rel="noopener">Website ↗</a>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/symbols-screen-1.webp?v=2" alt="" width="540" height="1173" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#2b52a8">
-          <span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="City Transport icon" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="City Transport icon" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="apps/city-transport/">City Transport</a></h3>
             <p class="home-app-tagline">Real-time GPS tracking for transit across 70+ cities in 15 European countries.</p>
             <p class="home-app-meta">
               <span>iOS &amp; Android</span>
             </p>
           </div>
-        </article>
-
-        <article class="home-app" style="--tint:#a74246">
-          <span class="app-card-icon"><img src="/assets/images/apps/sciopero.webp" alt="Sciopero icon" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
-            <h3 class="home-app-name"><a href="apps/sciopero/">Oggi Sciopero</a></h3>
-            <p class="home-app-tagline">Is there a strike today? Train, metro and bus strikes in Italy, with guaranteed service hours and reminders.</p>
-            <p class="home-app-meta">
-              <span>iOS &amp; Android</span>
-            </p>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/city-transport-screen-1.webp" alt="" width="540" height="1171" loading="lazy" decoding="async" />
           </div>
         </article>
 
-        <article class="home-app" style="--tint:#3f9a7c">
-          <span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="Mapora icon" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+        <article class="home-app home-app--wide" style="--tint:#3f9a7c">
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="Mapora icon" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="apps/mapora/">Mapora: Travel Map &amp; Tracker</a></h3>
             <p class="home-app-tagline">Light up the countries you've visited on a 3D globe, import trips from your photos and play daily geography games.</p>
             <p class="home-app-meta">
               <span>iOS &amp; Android</span>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/mapora-screen-1.webp?v=3" alt="" width="540" height="1174" loading="lazy" decoding="async" />
+            <img src="/assets/images/apps/mapora-screen-2.webp?v=3" alt="" width="540" height="1174" loading="lazy" decoding="async" />
+            <img src="/assets/images/apps/mapora-screen-3.webp?v=3" alt="" width="540" height="1174" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#a33d59">
-          <span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="Teso icon" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="Teso icon" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="apps/teso/">Teso: Couples Games</a></h3>
             <p class="home-app-tagline">Private games for two, for every mood. No account needed, and your play history stays on your phone.</p>
             <p class="home-app-meta">
@@ -216,11 +213,14 @@
               <a href="https://apps.apple.com/app/id6758556545" target="_blank" rel="noopener">App Store ↗</a>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/teso-screen-1.webp?v=3" alt="" width="540" height="1174" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#5b6178">
-          <span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="Cosmos Pic icon" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="Cosmos Pic icon" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="apps/cosmos-pic/">Cosmos Pic</a></h3>
             <p class="home-app-tagline">Pick any date since 1995 and see the space photo taken that day, with the story behind it.</p>
             <p class="home-app-meta">
@@ -228,17 +228,37 @@
               <a href="https://apps.apple.com/app/id1541492945" target="_blank" rel="noopener">App Store ↗</a>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/cosmos-pic-screen-1.webp?v=2" alt="" width="540" height="1173" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#c4673d">
-          <span class="app-card-icon"><img src="/assets/images/apps/drevo.webp" alt="Drevo icon" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/drevo.webp" alt="Drevo icon" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="apps/drevo/">Drevo: Family Tree &amp; Album</a></h3>
             <p class="home-app-tagline">Keep your family's tree, old photos and voices together in one private album.</p>
             <p class="home-app-meta">
               <span>iOS</span>
               <a href="https://apps.apple.com/app/drevo-family-tree-album/id6827981056" target="_blank" rel="noopener">App Store ↗</a>
             </p>
+          </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/drevo-screen-1.webp" alt="" width="540" height="1173" loading="lazy" decoding="async" />
+          </div>
+        </article>
+
+        <article class="home-app" style="--tint:#a74246">
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/sciopero.webp" alt="Sciopero icon" width="256" height="256" decoding="async" loading="lazy" /></span>
+            <h3 class="home-app-name"><a href="apps/sciopero/">Oggi Sciopero</a></h3>
+            <p class="home-app-tagline">Is there a strike today? Train, metro and bus strikes in Italy, with guaranteed service hours and reminders.</p>
+            <p class="home-app-meta">
+              <span>iOS &amp; Android</span>
+            </p>
+          </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/sciopero-screen-1.webp" alt="" width="540" height="1174" loading="lazy" decoding="async" />
           </div>
         </article>
 
@@ -249,7 +269,6 @@
   <!-- About -->
   <section id="about">
     <div class="container home-about">
-      <img class="home-portrait" src="/assets/images/alex.webp" alt="Alex in a café, drinking from a white cup" width="720" height="900" loading="lazy" decoding="async" />
       <div class="home-about-text">
         <h2>A bit about me</h2>
         <p>I've been making mobile apps since 2017. I started on Android, spent years on native iOS, and now build for both.</p>
@@ -267,6 +286,34 @@
         </ul>
         <a href="/experience.html">My work history</a>
       </aside>
+    </div>
+  </section>
+
+  <!-- Work with me -->
+  <section id="work">
+    <div class="container">
+      <div class="app-panel" style="--tint:#0080f6">
+        <h2>Need something built?</h2>
+        <p>Alongside my own apps, I take on projects for other people. A rough idea is enough to start with.</p>
+        <dl class="features">
+          <div>
+            <dt>A mobile app</dt>
+            <dd>For iPhone, Android or both. I can take it from the first sketch to the App Store and Google Play, or add features to an app you already have.</dd>
+          </div>
+          <div>
+            <dt>A connected system</dt>
+            <dd>An app that works with everything around it: a server, payments, cloud storage or the tools your business already uses.</dd>
+          </div>
+          <div>
+            <dt>A website</dt>
+            <dd>A landing page, a product site or a web tool that loads fast and works well on a phone.</dd>
+          </div>
+        </dl>
+        <div class="hero-cta home-work-cta">
+          <a href="mailto:nadtoka.o.work@gmail.com?subject=Project%20idea" class="btn btn-primary">Tell me about your project</a>
+          <a href="https://www.upwork.com/freelancers/~019d344aadc210f4a5" target="_blank" rel="noopener" class="btn btn-secondary">Upwork profile</a>
+        </div>
+      </div>
     </div>
   </section>
 

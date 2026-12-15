@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -69,11 +69,10 @@
 
     /* ── FAQ ── */
     .faq-section-label {
-      font-size: 0.78rem;
+      font-size: 1.15rem;
       font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #498DF4;
+
+      color: var(--text);
       margin: 48px 0 20px;
     }
 
@@ -85,15 +84,11 @@
     }
 
     .faq-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
+      background: var(--bg-alt);
+
+      --r: 14px;
       overflow: hidden;
       transition: border-color 0.2s ease;
-    }
-
-    .faq-item[open] {
-      border-color: rgba(73, 141, 244, 0.35);
     }
 
     .faq-item summary {
@@ -119,8 +114,7 @@
       font-size: 0.925rem;
       color: var(--text-secondary);
       line-height: 1.7;
-      border-top: 1px solid var(--border);
-      padding-top: 16px;
+
     }
 
     .faq-body p {
@@ -145,8 +139,8 @@
       gap: 10px;
       align-items: flex-start;
       background: rgba(73, 141, 244, 0.07);
-      border: 1px solid rgba(73, 141, 244, 0.18);
-      border-radius: 10px;
+
+      --r: 10px;
       padding: 12px 14px;
       margin-top: 12px;
       font-size: 0.875rem;
@@ -163,8 +157,8 @@
     /* ── Contact box ── */
     .contact-card {
       background: var(--bg-alt);
-      border: 1px solid var(--border);
-      border-radius: 16px;
+
+      --r: 16px;
       padding: 28px 24px;
       display: flex;
       align-items: flex-start;
@@ -174,9 +168,9 @@
     .contact-card-icon {
       width: 44px;
       height: 44px;
-      border-radius: 12px;
+      --r: 12px;
       background: rgba(73, 141, 244, 0.1);
-      border: 1px solid rgba(73, 141, 244, 0.2);
+
       display: flex;
       align-items: center;
       justify-content: center;
@@ -348,7 +342,7 @@
     </nav>
   </div>
 
-  <section style="padding-top: 16px; border-top: none;">
+  <section style="padding-top: 16px;">
     <div class="container">
 
       <div class="support-hero">

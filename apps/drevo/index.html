@@ -6,6 +6,9 @@
   <title>Drevo: Family Tree &amp; Album</title>
   <meta name="description" content="Keep your family's tree, old photos and voices together in one private album. No accounts, no ads. For iPhone and iPad." />
   <link rel="canonical" href="https://kreatimont.com/apps/drevo/" />
+  <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/drevo/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/drevo/" />
+  <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/drevo/" />
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Alexandr Nadtoka" />
@@ -14,6 +17,7 @@
   <meta property="og:url" content="https://kreatimont.com/apps/drevo/" />
   <meta property="og:image" content="https://kreatimont.com/assets/images/og-image.jpg?v=3" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Drevo: Family Tree &amp; Album" />
@@ -25,7 +29,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -60,7 +64,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #c4673d">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <nav aria-label="Primary">
@@ -75,6 +79,7 @@
         <li><a href="/#apps">Apps</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
+        <li class="nav-langs"><a href="/it/apps/drevo/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a></li>
       </ul>
     </div>
   </nav>
@@ -87,6 +92,14 @@
       <a href="/#apps">Apps</a>
       <span>/</span>
       <span>Drevo</span>
+    </nav>
+  </div>
+
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
     </nav>
   </div>
 
@@ -109,19 +122,20 @@
     </div>
   </div>
 
-  <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Overview</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
-  </div>
-
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Screenshots">
     <div class="container">
-      <p class="section-label">About</p>
-      <h2 class="section-title">Every family has a story</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">
+      <div class="screenshots-row">
+        <img src="/assets/images/apps/drevo-screen-1.webp" alt="Drevo family tree, with the caption Every family has a story" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/drevo-screen-2.webp" alt="Drevo photo album" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/drevo-screen-3.webp" alt="Drevo recorded family stories" width="540" height="1173" decoding="async" class="screenshot" />
+      </div>
+    </div>
+  </section>
+
+  <section class="app-about">
+    <div class="container">
+      <h2>Every family has a story</h2>
+      <p>
         Drevo keeps yours in one private place: a family tree you can explore, an album of old prints,
         recordings in your relatives' own voices, and a map of how you all got here.
       </p>
@@ -131,12 +145,6 @@
         <span class="tech-pill">Voice stories</span>
         <span class="tech-pill">Family journeys</span>
         <span class="tech-pill">No accounts, no ads</span>
-      </div>
-
-      <div class="screenshots-row" style="margin-top: 32px;">
-        <img src="/assets/images/apps/drevo-screen-1.webp" alt="Drevo family tree, with the caption Every family has a story" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/drevo-screen-2.webp" alt="Drevo photo album" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/drevo-screen-3.webp" alt="Drevo recorded family stories" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
       </div>
     </div>
   </section>

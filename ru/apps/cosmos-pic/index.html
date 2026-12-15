@@ -7,6 +7,7 @@
   <meta name="description" content="Выберите любую дату с 1995 года и посмотрите космический снимок NASA этого дня, историю за ним и фото в полном разрешении." />
   <link rel="canonical" href="https://kreatimont.com/ru/apps/cosmos-pic/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/cosmos-pic/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/cosmos-pic/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/cosmos-pic/" />
   <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/cosmos-pic/" />
   <!-- Open Graph -->
@@ -18,6 +19,7 @@
   <meta property="og:image" content="https://kreatimont.com/assets/images/apps/cosmos-pic-og.jpg" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Cosmos Pic — Астрономические фото NASA по датам" />
@@ -29,7 +31,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -65,7 +67,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #5b6178">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <nav aria-label="Primary">
@@ -80,7 +82,7 @@
         <li><a href="/ru/#apps">Приложения</a></li>
         <li><a href="/ru/#about">Обо мне</a></li>
         <li><a href="/ru/#contact">Контакты</a></li>
-        <li><a href="/apps/cosmos-pic/" class="lang-toggle">EN</a></li>
+        <li class="nav-langs"><a href="/apps/cosmos-pic/" lang="en" hreflang="en" class="lang-toggle" title="English">EN</a><a href="/it/apps/cosmos-pic/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a></li>
       </ul>
     </div>
   </nav>
@@ -93,6 +95,14 @@
       <a href="/ru/#apps">Приложения</a>
       <span>/</span>
       <span>Cosmos Pic</span>
+    </nav>
+  </div>
+
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Обзор</a>
+      <a href="support.html">Поддержка</a>
+      <a href="privacy.html">Конфиденциальность</a>
     </nav>
   </div>
 
@@ -115,98 +125,76 @@
     </div>
   </div>
 
-  <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Обзор</a>
-      <a href="support.html">Поддержка</a>
-      <a href="privacy.html">Конфиденциальность</a>
-    </nav>
-  </div>
-
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Скриншоты">
     <div class="container">
-      <p class="section-label">О приложении</p>
-      <h2 class="section-title">Вселенная в любой день</h2>
-      <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; max-width: 620px;">
+      <div class="screenshots-row">
+        <img src="/assets/images/apps/cosmos-pic-screen-1-ru.webp" alt="Выбор даты, чтобы увидеть космический снимок этого дня" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/cosmos-pic-screen-2-ru.webp" alt="«Столпы творения», снимок Хаббла от 7 января 2015 года" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/cosmos-pic-screen-3-ru.webp" alt="Туманность Южное Кольцо, снимок телескопа Уэбб" width="540" height="1173" decoding="async" class="screenshot" />
+      </div>
+    </div>
+  </section>
+
+  <section class="app-about">
+    <div class="container">
+      <h2>Вселенная в любой день</h2>
+      <p>
         NASA ежедневно публикует потрясающие снимки вселенной с 1995 года в рамках программы «Астрономическая картинка дня».
         Cosmos Pic открывает весь этот архив для вас —
         выберите любую дату и узнайте, что было там.
       </p>
-      <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; max-width: 620px; margin-top: 16px;">
+      <p>
         Интересно, как выглядел космос в день вашего рождения? В день знакомства с кем-то особенным?
         В любую дату начиная с 16 июня 1995 года? Просто нажмите и узнайте.
       </p>
     </div>
   </section>
 
-  <section>
+  <section class="app-features">
     <div class="container">
-      <p class="section-label">Возможности</p>
-      <h2 class="section-title">Что внутри</h2>
-      <p class="section-subtitle">Просто, красиво и бесконечно увлекательно.</p>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">📅</div>
-          <p class="feature-title">Просмотр по датам</p>
-          <p class="feature-desc">Выберите любую дату с 1995 года до сегодня и мгновенно увидьте «Астрономическую картинку дня» NASA за этот момент.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔭</div>
-          <p class="feature-title">Фото в полном разрешении</p>
-          <p class="feature-desc">Открывайте снимки в полном разрешении, увеличивайте, чтобы рассмотреть каждую деталь, и смахивайте вниз, чтобы закрыть. Работает на любом iPhone и iPad.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📖</div>
-          <p class="feature-title">Подробные описания</p>
-          <p class="feature-desc">Читайте историю каждого снимка: что на нём, каким телескопом он сделан и почему это важно.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">💾</div>
-          <p class="feature-title">Сохранение и публикация</p>
-          <p class="feature-desc">Сохраняйте любимые космические снимки в фотобиблиотеку или делитесь ими с друзьями и близкими.</p>
-        </div>
+      <div class="app-panel">
+        <h2>Что внутри</h2>
+              <p>Просто, красиво и бесконечно увлекательно.</p>
+        <dl class="features">
+          <div>
+            <dt>Просмотр по датам</dt>
+            <dd>Выберите любую дату с 1995 года до сегодня и мгновенно увидьте «Астрономическую картинку дня» NASA за этот момент.</dd>
+          </div>
+          <div>
+            <dt>Фото в полном разрешении</dt>
+            <dd>Открывайте снимки в полном разрешении, увеличивайте, чтобы рассмотреть каждую деталь, и смахивайте вниз, чтобы закрыть. Работает на любом iPhone и iPad.</dd>
+          </div>
+          <div>
+            <dt>Подробные описания</dt>
+            <dd>Читайте историю каждого снимка: что на нём, каким телескопом он сделан и почему это важно.</dd>
+          </div>
+          <div>
+            <dt>Сохранение и публикация</dt>
+            <dd>Сохраняйте любимые космические снимки в фотобиблиотеку или делитесь ими с друзьями и близкими.</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-
-  <!-- Screenshots -->
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">Скриншоты</p>
-      <h2 class="section-title">Посмотри</h2>
-      <p class="section-subtitle">Выберите день, посмотрите его снимок и рассмотрите каждую деталь.</p>
-      <div class="screenshots-row">
-        <img src="/assets/images/apps/cosmos-pic-screen-1-ru.webp" alt="Выбор даты, чтобы увидеть космический снимок этого дня" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/cosmos-pic-screen-2-ru.webp" alt="«Столпы творения», снимок Хаббла от 7 января 2015 года" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/cosmos-pic-screen-3-ru.webp" alt="Туманность Южное Кольцо, снимок телескопа Уэбб" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
+      <div class="info-card">
+        <h2>Без регистрации</h2>
+        <p>Cosmos Pic показывает публичные снимки NASA. Без входа и без персональных данных. Анонимная аналитика и отчёты о сбоях помогают улучшать приложение.</p>
+        <a href="privacy.html" class="btn btn-secondary">Политика конфиденциальности</a>
       </div>
-    </div>
-  </section>
-
-  <!-- Tech Stack -->
-  <section>
-    <div class="container">
-      <p class="section-label">Стек</p>
-      <h2 class="section-title">Создано с</h2>
-      <div class="tech-list">
-        <span class="tech-pill">Swift</span>
-        <span class="tech-pill">UIKit</span>
-        <span class="tech-pill">SnapKit</span>
-        <span class="tech-pill">Kingfisher</span>
-        <span class="tech-pill">NASA APOD API</span>
-        <span class="tech-pill">Firebase</span>
+      <div class="info-card">
+        <h2>Создано с</h2>
+        <div class="tech-list">
+          <span class="tech-pill">Swift</span>
+          <span class="tech-pill">UIKit</span>
+          <span class="tech-pill">SnapKit</span>
+          <span class="tech-pill">Kingfisher</span>
+          <span class="tech-pill">NASA APOD API</span>
+          <span class="tech-pill">Firebase</span>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <p class="section-label">Конфиденциальность</p>
-      <h2 class="section-title">Без регистрации</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">Cosmos Pic показывает публичные снимки NASA. Без входа и без персональных данных. Анонимная аналитика и отчёты о сбоях помогают улучшать приложение.</p>
-      <a href="privacy.html" class="btn btn-secondary">Политика конфиденциальности</a>
     </div>
   </section>
 

@@ -7,6 +7,7 @@
   <meta name="description" content="Мобильный разработчик нативных приложений для iOS и Android с фокусом на UI/UX — Mapora, Teso, City Transport, Cosmos Pic, Symbols, My Clients." />
   <link rel="canonical" href="https://kreatimont.com/ru/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/" />
   <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/" />
   <!-- Open Graph -->
@@ -21,6 +22,7 @@
   <meta property="og:image:alt" content="Александр Надтока — iOS & Android разработчик" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://kreatimont.com/assets/images/og-image.jpg?v=3" />
@@ -33,7 +35,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -109,7 +111,7 @@
         <li><a href="#about">Обо мне</a></li>
         <li><a href="/ru/experience.html">Опыт</a></li>
         <li><a href="#contact">Контакты</a></li>
-        <li><a href="/" class="lang-toggle">EN</a></li>
+        <li class="nav-langs"><a href="/" lang="en" hreflang="en" class="lang-toggle" title="English">EN</a><a href="/it/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a></li>
       </ul>
     </div>
   </nav>
@@ -119,22 +121,14 @@
   <section class="home-hero">
     <div class="container home-hero-inner">
       <div>
-        <img class="home-avatar" src="/assets/images/alex-avatar.webp" alt="" width="192" height="192" decoding="async" />
         <h1>Привет, я Александр.</h1>
         <p class="home-hero-sub">Независимый разработчик, делаю мобильные приложения: дневник записей, трекер путешествий, игры и не только.</p>
         <div class="hero-cta">
           <a href="#apps" class="btn btn-primary">Смотреть приложения</a>
-          <a href="#contact" class="btn btn-secondary">Написать мне</a>
+          <a href="#work" class="btn btn-secondary">Заказать разработку</a>
         </div>
       </div>
-      <nav class="home-screen" aria-label="Мои приложения">
-        <a href="/ru/apps/my-clients/" style="--i:0"><span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="" width="256" height="256" decoding="async" /></span>My Clients</a>
-        <a href="/ru/apps/symbols/" style="--i:1"><span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="" width="256" height="256" decoding="async" /></span>Symbols</a>
-        <a href="/ru/apps/city-transport/" style="--i:2"><span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="" width="256" height="256" decoding="async" /></span>Transport</a>
-        <a href="/ru/apps/mapora/" style="--i:3"><span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="" width="256" height="256" decoding="async" /></span>Mapora</a>
-        <a href="/apps/teso/" style="--i:4"><span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="" width="256" height="256" decoding="async" /></span>Teso</a>
-        <a href="/ru/apps/cosmos-pic/" style="--i:5"><span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="" width="256" height="256" decoding="async" /></span>Cosmos Pic</a>
-      </nav>
+      <img class="home-portrait" src="/assets/images/alex.webp" alt="Александр в кафе с белой чашкой в руке" width="720" height="900" fetchpriority="high" decoding="async" />
     </div>
   </section>
 
@@ -145,9 +139,9 @@
       <p class="home-lede">Все бесплатные. Нажми на любое, чтобы узнать больше.</p>
       <div class="home-apps">
 
-        <article class="home-app" style="--tint:#0080f6">
-          <span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="Иконка My Clients" width="256" height="256" decoding="async" /></span>
-          <div>
+        <article class="home-app home-app--wide" style="--tint:#0080f6">
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/my-clients.webp" alt="Иконка My Clients" width="256" height="256" decoding="async" /></span>
             <h3 class="home-app-name"><a href="/ru/apps/my-clients/">My Clients</a></h3>
             <p class="home-app-tagline">Записи, клиенты, доход и расходы — в одном простом приложении.</p>
             <p class="home-app-meta">
@@ -155,11 +149,16 @@
               <a href="https://myclients.work/ru/" target="_blank" rel="noopener">Сайт ↗</a>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/my-clients-screen-1-ru.webp?v=2" alt="" width="540" height="1171" loading="lazy" decoding="async" />
+            <img src="/assets/images/apps/my-clients-screen-2-ru.webp?v=2" alt="" width="540" height="1171" loading="lazy" decoding="async" />
+            <img src="/assets/images/apps/my-clients-screen-3-ru.webp?v=2" alt="" width="540" height="1171" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#f37421">
-          <span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="Иконка Symbols" width="256" height="256" decoding="async" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/symbols.webp" alt="Иконка Symbols" width="256" height="256" decoding="async" /></span>
             <h3 class="home-app-name"><a href="/ru/apps/symbols/">Symbols: шрифты и клавиатура</a></h3>
             <p class="home-app-tagline">Красивые шрифты, каомодзи и любой символ Юникода — в одно касание.</p>
             <p class="home-app-meta">
@@ -167,33 +166,44 @@
               <a href="https://symbols-keyboard.app" target="_blank" rel="noopener">Сайт ↗</a>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/symbols-screen-1-ru.webp" alt="" width="540" height="1173" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#2b52a8">
-          <span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="Иконка City Transport" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/city-transport.webp" alt="Иконка City Transport" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="/ru/apps/city-transport/">City Transport</a></h3>
             <p class="home-app-tagline">GPS-трекинг транспорта в 70+ городах 15 стран Европы.</p>
             <p class="home-app-meta">
               <span>iOS и Android</span>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/city-transport-screen-1-ru.webp" alt="" width="540" height="1171" loading="lazy" decoding="async" />
+          </div>
         </article>
 
-        <article class="home-app" style="--tint:#3f9a7c">
-          <span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="Иконка Mapora" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+        <article class="home-app home-app--wide" style="--tint:#3f9a7c">
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/mapora.webp?v=2" alt="Иконка Mapora" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="/ru/apps/mapora/">Mapora: Карта путешествий</a></h3>
             <p class="home-app-tagline">Отмечай на 3D-глобусе страны, где ты был, импортируй поездки из фото и играй в ежедневные игры по географии.</p>
             <p class="home-app-meta">
               <span>iOS и Android</span>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/mapora-screen-1-ru.webp?v=3" alt="" width="540" height="1174" loading="lazy" decoding="async" />
+            <img src="/assets/images/apps/mapora-screen-2-ru.webp?v=3" alt="" width="540" height="1174" loading="lazy" decoding="async" />
+            <img src="/assets/images/apps/mapora-screen-3-ru.webp?v=3" alt="" width="540" height="1174" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#a33d59">
-          <span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="Иконка Teso" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/teso.webp" alt="Иконка Teso" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="/apps/teso/">Teso: Couples Games</a></h3>
             <p class="home-app-tagline">Приватные игры для двоих на любое настроение. Без аккаунта, история игр остаётся на телефоне.</p>
             <p class="home-app-meta">
@@ -201,17 +211,23 @@
               <a href="https://apps.apple.com/app/id6758556545" target="_blank" rel="noopener">App Store ↗</a>
             </p>
           </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/teso-screen-1.webp?v=3" alt="" width="540" height="1174" loading="lazy" decoding="async" />
+          </div>
         </article>
 
         <article class="home-app" style="--tint:#5b6178">
-          <span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="Иконка Cosmos Pic" width="256" height="256" decoding="async" loading="lazy" /></span>
-          <div>
+          <div class="home-app-text">
+            <span class="app-card-icon"><img src="/assets/images/apps/cosmos-pic.webp" alt="Иконка Cosmos Pic" width="256" height="256" decoding="async" loading="lazy" /></span>
             <h3 class="home-app-name"><a href="/ru/apps/cosmos-pic/">Cosmos Pic</a></h3>
             <p class="home-app-tagline">Выбери любую дату с 1995 года и посмотри космический снимок этого дня и историю за ним.</p>
             <p class="home-app-meta">
               <span>iOS</span>
               <a href="https://apps.apple.com/app/id1541492945" target="_blank" rel="noopener">App Store ↗</a>
             </p>
+          </div>
+          <div class="home-app-shots">
+            <img src="/assets/images/apps/cosmos-pic-screen-1-ru.webp" alt="" width="540" height="1173" loading="lazy" decoding="async" />
           </div>
         </article>
 
@@ -222,7 +238,6 @@
   <!-- About -->
   <section id="about">
     <div class="container home-about">
-      <img class="home-portrait" src="/assets/images/alex.webp" alt="Александр в кафе с белой чашкой в руке" width="720" height="900" loading="lazy" decoding="async" />
       <div class="home-about-text">
         <h2>Немного обо мне</h2>
         <p>Делаю мобильные приложения с 2017 года. Начинал с Android, несколько лет писал нативно под iOS, а теперь делаю под обе платформы.</p>
@@ -240,6 +255,34 @@
         </ul>
         <a href="/ru/experience.html">Где я работал</a>
       </aside>
+    </div>
+  </section>
+
+  <!-- Work with me -->
+  <section id="work">
+    <div class="container">
+      <div class="app-panel" style="--tint:#0080f6">
+        <h2>Нужна разработка?</h2>
+        <p>Помимо своих приложений, я берусь за проекты на заказ. Для начала хватит и идеи в общих чертах.</p>
+        <dl class="features">
+          <div>
+            <dt>Мобильное приложение</dt>
+            <dd>Для iPhone, Android или сразу для обеих платформ. Сделаю с нуля до публикации в App Store и Google Play или добавлю функции в готовое приложение.</dd>
+          </div>
+          <div>
+            <dt>Система с интеграциями</dt>
+            <dd>Приложение, связанное со всем, что нужно: сервером, оплатой, облачным хранилищем или сервисами, которыми уже пользуется твой бизнес.</dd>
+          </div>
+          <div>
+            <dt>Сайт</dt>
+            <dd>Лендинг, сайт продукта или веб-сервис, который быстро загружается и удобно работает на телефоне.</dd>
+          </div>
+        </dl>
+        <div class="hero-cta home-work-cta">
+          <a href="mailto:nadtoka.o.work@gmail.com?subject=%D0%98%D0%B4%D0%B5%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0" class="btn btn-primary">Рассказать о проекте</a>
+          <a href="https://www.upwork.com/freelancers/~019d344aadc210f4a5" target="_blank" rel="noopener" class="btn btn-secondary">Профиль на Upwork</a>
+        </div>
+      </div>
     </div>
   </section>
 

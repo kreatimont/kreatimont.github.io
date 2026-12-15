@@ -14,6 +14,7 @@
   <meta property="og:url" content="https://kreatimont.com/apps/my-clients/" />
   <meta property="og:image" content="https://kreatimont.com/assets/images/apps/my-clients-og.jpg" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <meta property="og:locale:alternate" content="ru_RU" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -26,7 +27,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -66,7 +67,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #0080f6">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- Nav -->
@@ -82,7 +83,7 @@
         <li><a href="/#apps">Apps</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
-        <li><a href="/ru/apps/my-clients/" class="lang-toggle">RU</a></li>
+        <li class="nav-langs"><a href="/it/apps/my-clients/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a><a href="/ru/apps/my-clients/" lang="ru" hreflang="ru" class="lang-toggle" title="Русский">RU</a></li>
       </ul>
     </div>
   </nav>
@@ -99,7 +100,16 @@
     </nav>
   </div>
 
-  <!-- App Hero -->
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="https://myclients.work" target="_blank" rel="noopener">Website ↗</a>
+    </nav>
+  </div>
+
   <div class="app-hero">
     <div class="container">
       <div class="app-hero-inner">
@@ -117,121 +127,84 @@
               <img src="/assets/images/badges/google-play-en.svg" alt="Get it on Google Play" height="48" />
             </a>
           </div>
-          <p style="margin-top: 16px;"><a href="https://myclients.work" target="_blank" rel="noopener" class="btn btn-primary">Visit myclients.work ↗</a></p>
+          <p class="app-hero-site"><a href="https://myclients.work" target="_blank" rel="noopener">Visit myclients.work ↗</a></p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Stats -->
-  <div class="app-stats">
-    <div class="app-stats-row">
-      <div class="app-stat">
-        <div class="app-stat-value">25K</div>
-        <div class="app-stat-label">Active users per month</div>
-      </div>
-      <div class="app-stat">
-        <div class="app-stat-value">4.9★</div>
-        <div class="app-stat-label">App Store rating</div>
-      </div>
-      <div class="app-stat">
-        <div class="app-stat-value">20</div>
-        <div class="app-stat-label">Languages</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Page Nav -->
   <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Overview</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Use</a>
-      <a href="https://myclients.work" target="_blank" rel="noopener">Website ↗</a>
-    </nav>
+    <dl class="app-stats">
+      <div><dt>Active users per month</dt><dd>25K</dd></div>
+      <div><dt>App Store rating</dt><dd>4.9★</dd></div>
+      <div><dt>Languages</dt><dd>20</dd></div>
+    </dl>
   </div>
 
-  <!-- Features -->
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Screenshots">
     <div class="container">
-      <p class="section-label">Features</p>
-      <h2 class="section-title">Everything you need, nothing you don&rsquo;t.</h2>
-      <p class="section-subtitle">My Clients is built for independent professionals who want a clean, fast way to manage their work — no complexity, no monthly fees.</p>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">👤</div>
-          <p class="feature-title">Client Records</p>
-          <p class="feature-desc">Store names, contacts, notes and full visit history for every client. Rebook in one tap, or call, message or open Instagram.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📅</div>
-          <p class="feature-title">Appointments &amp; Reminders</p>
-          <p class="feature-desc">Book sessions with service, price and time, and get automatic reminders from 30 minutes to a day before.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">💰</div>
-          <p class="feature-title">Income &amp; Expenses</p>
-          <p class="feature-desc">Track income for any period, log expenses by category, and see your net profit. Prepayments and 28 currencies supported.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📊</div>
-          <p class="feature-title">Statistics &amp; Reports</p>
-          <p class="feature-desc">Clear income charts and trends, period comparisons and revenue goals. Export full reports to PDF and CSV.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🧩</div>
-          <p class="feature-title">Home-Screen Widgets</p>
-          <p class="feature-desc">Today's appointments and this month's income at a glance — right on your home screen.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🌍</div>
-          <p class="feature-title">20 Languages &amp; Themes</p>
-          <p class="feature-desc">Light, dark or system theme, custom accent colors and 20 interface languages. Make it yours.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Screenshots -->
-  <section>
-    <div class="container">
-      <p class="section-label">Screenshots</p>
-      <h2 class="section-title">Take a look</h2>
-      <p class="section-subtitle">A clean, native interface — from your daily schedule to income stats and client history.</p>
       <div class="screenshots-row">
-        <img src="/assets/images/apps/my-clients-screen-1.webp" alt="My Clients — daily appointment list with services and prices" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/my-clients-screen-2.webp" alt="My Clients — monthly income statistics and revenue goal" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/my-clients-screen-3.webp" alt="My Clients — full visit history for a client" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/my-clients-screen-1.webp?v=2" alt="My Clients — daily appointment list with services and prices" width="540" height="1171" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/my-clients-screen-2.webp?v=2" alt="My Clients — monthly income statistics and revenue goal" width="540" height="1171" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/my-clients-screen-3.webp?v=2" alt="My Clients — full visit history for a client" width="540" height="1171" decoding="async" class="screenshot" />
       </div>
     </div>
   </section>
 
-  <!-- Tech Stack -->
-  <section>
+  <section class="app-features">
     <div class="container">
-      <p class="section-label">Stack</p>
-      <h2 class="section-title">Built with</h2>
-      <div class="tech-list">
-        <span class="tech-pill">Swift</span>
-        <span class="tech-pill">UIKit</span>
-        <span class="tech-pill">SnapKit</span>
-        <span class="tech-pill">Core Data</span>
-        <span class="tech-pill">Kotlin</span>
-        <span class="tech-pill">Jetpack Compose</span>
-        <span class="tech-pill">Room</span>
+      <div class="app-panel">
+        <h2>Everything you need, nothing you don&rsquo;t.</h2>
+              <p>My Clients is built for independent professionals who want a clean, fast way to manage their work.</p>
+        <dl class="features">
+          <div>
+            <dt>Client Records</dt>
+            <dd>Store names, contacts, notes and full visit history for every client. Rebook in one tap, or call, message or open Instagram.</dd>
+          </div>
+          <div>
+            <dt>Appointments &amp; Reminders</dt>
+            <dd>Book sessions with service, price and time, and get automatic reminders from 30 minutes to a day before.</dd>
+          </div>
+          <div>
+            <dt>Income &amp; Expenses</dt>
+            <dd>Track income for any period, log expenses by category, and see your net profit. Prepayments and 28 currencies supported.</dd>
+          </div>
+          <div>
+            <dt>Statistics &amp; Reports</dt>
+            <dd>Clear income charts and trends, period comparisons and revenue goals. Export full reports to PDF and CSV.</dd>
+          </div>
+          <div>
+            <dt>Home-Screen Widgets</dt>
+            <dd>Today's appointments and this month's income at a glance — right on your home screen.</dd>
+          </div>
+          <div>
+            <dt>20 Languages &amp; Themes</dt>
+            <dd>Light, dark or system theme, custom accent colors and 20 interface languages. Make it yours.</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <!-- Privacy callout -->
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">Privacy</p>
-      <h2 class="section-title">Your data never leaves your phone.</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">My Clients stores all records locally on your device. No cloud sync, no accounts, no third-party sharing — ever.</p>
-      <a href="privacy.html" class="btn btn-secondary">Read Privacy Policy</a>
+      <div class="info-card">
+        <h2>Your client data stays yours</h2>
+        <p>No account and no sign-up. Your client records stay on your device and, if you choose, in your own iCloud or Google backup.</p>
+        <a href="privacy.html" class="btn btn-secondary">Read Privacy Policy</a>
+      </div>
+      <div class="info-card">
+        <h2>Built with</h2>
+        <div class="tech-list">
+          <span class="tech-pill">Swift</span>
+          <span class="tech-pill">UIKit</span>
+          <span class="tech-pill">SnapKit</span>
+          <span class="tech-pill">Core Data</span>
+          <span class="tech-pill">Kotlin</span>
+          <span class="tech-pill">Jetpack Compose</span>
+          <span class="tech-pill">Room</span>
+        </div>
+      </div>
     </div>
   </section>
 

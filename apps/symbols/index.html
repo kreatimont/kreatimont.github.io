@@ -7,6 +7,7 @@
   <meta name="description" content="Fancy fonts, kaomoji and 26,000+ Unicode symbols, one tap to copy. For iPhone, iPad, Mac and Android." />
   <link rel="canonical" href="https://kreatimont.com/apps/symbols/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/symbols/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/symbols/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/symbols/" />
   <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/symbols/" />
   <!-- Open Graph -->
@@ -17,6 +18,7 @@
   <meta property="og:url" content="https://kreatimont.com/apps/symbols/" />
   <meta property="og:image" content="https://kreatimont.com/assets/images/apps/symbols-og.jpg" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <meta property="og:locale:alternate" content="ru_RU" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -29,7 +31,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -65,7 +67,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #f37421">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <nav aria-label="Primary">
@@ -80,7 +82,7 @@
         <li><a href="/#apps">Apps</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
-        <li><a href="/ru/apps/symbols/" class="lang-toggle">RU</a></li>
+        <li class="nav-langs"><a href="/it/apps/symbols/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a><a href="/ru/apps/symbols/" lang="ru" hreflang="ru" class="lang-toggle" title="Русский">RU</a></li>
       </ul>
     </div>
   </nav>
@@ -93,6 +95,15 @@
       <a href="/#apps">Apps</a>
       <span>/</span>
       <span>Symbols</span>
+    </nav>
+  </div>
+
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="https://symbols-keyboard.app/privacy">Privacy Policy</a>
+      <a href="https://symbols-keyboard.app" target="_blank" rel="noopener">Website ↗</a>
     </nav>
   </div>
 
@@ -113,53 +124,41 @@
               <img src="/assets/images/badges/google-play-en.svg" alt="Get it on Google Play" height="48" />
             </a>
           </div>
-          <p style="margin-top: 16px;"><a href="https://symbols-keyboard.app" class="btn btn-primary">Visit symbols-keyboard.app ↗</a></p>
+          <p class="app-hero-site"><a href="https://symbols-keyboard.app">Visit symbols-keyboard.app ↗</a></p>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Overview</a>
-      <a href="support.html">Support</a>
-      <a href="https://symbols-keyboard.app/privacy">Privacy Policy</a>
-      <a href="https://symbols-keyboard.app" target="_blank" rel="noopener">Website ↗</a>
-    </nav>
-  </div>
-
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Screenshots">
     <div class="container">
-      <p class="section-label">About</p>
-      <h2 class="section-title">Fancy fonts, symbols &amp; kaomoji</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">Make your bio, posts and messages stand out, then copy any special character in one tap.</p>
+      <div class="screenshots-row">
+        <img src="/assets/images/apps/symbols-screen-1.webp?v=2" alt="Symbols grid with favorites and arrows, one tap to copy" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/symbols-screen-2.webp?v=2" alt="Fancy Text turning a name into bold, italic and script styles" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/symbols-screen-3.webp?v=2" alt="The Symbols keyboard typing symbols in another app" width="540" height="1173" decoding="async" class="screenshot" />
+      </div>
+    </div>
+  </section>
+
+  <section class="app-about">
+    <div class="container">
+      <h2>Fancy fonts, symbols &amp; kaomoji</h2>
+      <p>Make your bio, posts and messages stand out, then copy any special character in one tap.</p>
       <div class="tech-list">
         <span class="tech-pill">23 text styles</span>
         <span class="tech-pill">80+ kaomoji</span>
         <span class="tech-pill">26,000+ symbols</span>
         <span class="tech-pill">Symbols keyboard</span>
       </div>
-      <p style="margin-top: 32px;"><a href="https://symbols-keyboard.app" class="btn btn-primary">Try Fancy Text on symbols-keyboard.app ↗</a></p>
+      <p><a href="https://symbols-keyboard.app" class="btn btn-primary">Try Fancy Text on symbols-keyboard.app ↗</a></p>
     </div>
   </section>
 
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">New</p>
-      <h2 class="section-title">Search by vibe</h2>
-      <p class="section-subtitle">Type what you mean, like "done", "money" or "cozy", in any language, and Apple Intelligence suggests matching symbols right on your device. Open search, Fancy Text or Kaomoji from Control Center, the Lock Screen or the Action button.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <p class="section-label">Screenshots</p>
-      <h2 class="section-title">Take a look</h2>
-      <p class="section-subtitle">Every symbol, Fancy Text styles and the Symbols keyboard.</p>
-      <div class="screenshots-row">
-        <img src="/assets/images/apps/symbols-screen-1.webp?v=2" alt="Symbols grid with favorites and arrows, one tap to copy" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/symbols-screen-2.webp?v=2" alt="Fancy Text turning a name into bold, italic and script styles" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/symbols-screen-3.webp?v=2" alt="The Symbols keyboard typing symbols in another app" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
+      <div class="info-card">
+        <h2>Search by vibe</h2>
+        <p>Type what you mean, like "done", "money" or "cozy", in any language, and Apple Intelligence suggests matching symbols right on your device. Open search, Fancy Text or Kaomoji from Control Center, the Lock Screen or the Action button.</p>
       </div>
     </div>
   </section>

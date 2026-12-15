@@ -7,6 +7,7 @@
   <meta name="description" content="Pick any date since 1995 and see NASA's space photo of that day, with the story behind it and a full-resolution viewer." />
   <link rel="canonical" href="https://kreatimont.com/apps/cosmos-pic/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/cosmos-pic/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/cosmos-pic/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/cosmos-pic/" />
   <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/cosmos-pic/" />
   <!-- Open Graph -->
@@ -17,6 +18,7 @@
   <meta property="og:url" content="https://kreatimont.com/apps/cosmos-pic/" />
   <meta property="og:image" content="https://kreatimont.com/assets/images/apps/cosmos-pic-og.jpg" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <meta property="og:locale:alternate" content="ru_RU" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -29,7 +31,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -64,7 +66,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #5b6178">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <nav aria-label="Primary">
@@ -79,7 +81,7 @@
         <li><a href="/#apps">Apps</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
-        <li><a href="/ru/apps/cosmos-pic/" class="lang-toggle">RU</a></li>
+        <li class="nav-langs"><a href="/it/apps/cosmos-pic/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a><a href="/ru/apps/cosmos-pic/" lang="ru" hreflang="ru" class="lang-toggle" title="Русский">RU</a></li>
       </ul>
     </div>
   </nav>
@@ -92,6 +94,14 @@
       <a href="/#apps">Apps</a>
       <span>/</span>
       <span>Cosmos Pic</span>
+    </nav>
+  </div>
+
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
     </nav>
   </div>
 
@@ -114,98 +124,76 @@
     </div>
   </div>
 
-  <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Overview</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
-  </div>
-
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Screenshots">
     <div class="container">
-      <p class="section-label">About</p>
-      <h2 class="section-title">The universe, on any day</h2>
-      <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; max-width: 620px;">
+      <div class="screenshots-row">
+        <img src="/assets/images/apps/cosmos-pic-screen-1.webp?v=2" alt="Date picker for choosing a day to see its space photo" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/cosmos-pic-screen-2.webp?v=2" alt="The Pillars of Creation, Hubble's photo from January 7, 2015" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/cosmos-pic-screen-3.webp?v=2" alt="Webb's Southern Ring Nebula photo" width="540" height="1173" decoding="async" class="screenshot" />
+      </div>
+    </div>
+  </section>
+
+  <section class="app-about">
+    <div class="container">
+      <h2>The universe, on any day</h2>
+      <p>
         NASA has been capturing and sharing stunning images of our universe every day since 1995 through their
         Astronomy Picture of the Day program. Cosmos Pic brings that entire archive to your fingertips —
         pick any date and see what was out there.
       </p>
-      <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; max-width: 620px; margin-top: 16px;">
+      <p>
         Curious what the cosmos looked like on your birthday? The day you met someone special?
         Any date back to June 16, 1995? Just tap and find out.
       </p>
     </div>
   </section>
 
-  <section>
+  <section class="app-features">
     <div class="container">
-      <p class="section-label">Features</p>
-      <h2 class="section-title">What's Inside</h2>
-      <p class="section-subtitle">Simple, beautiful, and endlessly explorable.</p>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">📅</div>
-          <p class="feature-title">Browse by Date</p>
-          <p class="feature-desc">Pick any date from 1995 to today and instantly see NASA's Astronomy Picture of the Day for that moment.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔭</div>
-          <p class="feature-title">Full-Resolution Photos</p>
-          <p class="feature-desc">Open photos in a full-resolution viewer, zoom in to explore every detail, and swipe down to close. Works on every iPhone and iPad.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📖</div>
-          <p class="feature-title">Detailed Descriptions</p>
-          <p class="feature-desc">Read the story behind each photo: what you're looking at, which telescope took it and why it matters.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">💾</div>
-          <p class="feature-title">Save &amp; Share</p>
-          <p class="feature-desc">Save your favourite cosmic images to your photo library or share them with friends and family.</p>
-        </div>
+      <div class="app-panel">
+        <h2>What's Inside</h2>
+              <p>Simple, beautiful, and endlessly explorable.</p>
+        <dl class="features">
+          <div>
+            <dt>Browse by Date</dt>
+            <dd>Pick any date from 1995 to today and instantly see NASA's Astronomy Picture of the Day for that moment.</dd>
+          </div>
+          <div>
+            <dt>Full-Resolution Photos</dt>
+            <dd>Open photos in a full-resolution viewer, zoom in to explore every detail, and swipe down to close. Works on every iPhone and iPad.</dd>
+          </div>
+          <div>
+            <dt>Detailed Descriptions</dt>
+            <dd>Read the story behind each photo: what you're looking at, which telescope took it and why it matters.</dd>
+          </div>
+          <div>
+            <dt>Save &amp; Share</dt>
+            <dd>Save your favourite cosmic images to your photo library or share them with friends and family.</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-
-  <!-- Screenshots -->
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">Screenshots</p>
-      <h2 class="section-title">Take a look</h2>
-      <p class="section-subtitle">Pick a day, see its photo, zoom in on every detail.</p>
-      <div class="screenshots-row">
-        <img src="/assets/images/apps/cosmos-pic-screen-1.webp?v=2" alt="Date picker for choosing a day to see its space photo" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/cosmos-pic-screen-2.webp?v=2" alt="The Pillars of Creation, Hubble's photo from January 7, 2015" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/cosmos-pic-screen-3.webp?v=2" alt="Webb's Southern Ring Nebula photo" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
+      <div class="info-card">
+        <h2>No account required</h2>
+        <p>Cosmos Pic shows public NASA photos. No sign-in and no personal data. Anonymous analytics and crash reports help improve the app.</p>
+        <a href="privacy.html" class="btn btn-secondary">Read Full Privacy Policy</a>
       </div>
-    </div>
-  </section>
-
-  <!-- Tech Stack -->
-  <section>
-    <div class="container">
-      <p class="section-label">Stack</p>
-      <h2 class="section-title">Built with</h2>
-      <div class="tech-list">
-        <span class="tech-pill">Swift</span>
-        <span class="tech-pill">UIKit</span>
-        <span class="tech-pill">SnapKit</span>
-        <span class="tech-pill">Kingfisher</span>
-        <span class="tech-pill">NASA APOD API</span>
-        <span class="tech-pill">Firebase</span>
+      <div class="info-card">
+        <h2>Built with</h2>
+        <div class="tech-list">
+          <span class="tech-pill">Swift</span>
+          <span class="tech-pill">UIKit</span>
+          <span class="tech-pill">SnapKit</span>
+          <span class="tech-pill">Kingfisher</span>
+          <span class="tech-pill">NASA APOD API</span>
+          <span class="tech-pill">Firebase</span>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <p class="section-label">Privacy</p>
-      <h2 class="section-title">No account required</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">Cosmos Pic shows public NASA photos. No sign-in and no personal data. Anonymous analytics and crash reports help improve the app.</p>
-      <a href="privacy.html" class="btn btn-secondary">Read Full Privacy Policy</a>
     </div>
   </section>
 

@@ -7,6 +7,7 @@
   <meta name="description" content="Отмечай на 3D-глобусе все страны, где ты был, импортируй поездки из фото, отслеживай города и регионы и играй в географические игры каждый день. Для iPhone и Android." />
   <link rel="canonical" href="https://kreatimont.com/ru/apps/mapora/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/mapora/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/mapora/" />
   <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/mapora/" />
   <!-- Open Graph -->
@@ -18,6 +19,7 @@
   <meta property="og:image" content="https://kreatimont.com/assets/images/apps/mapora-og.jpg?v=2" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Mapora: Карта путешествий" />
@@ -29,7 +31,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -66,7 +68,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #3f9a7c">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <nav aria-label="Primary">
@@ -81,7 +83,7 @@
         <li><a href="/ru/#apps">Приложения</a></li>
         <li><a href="/ru/#about">Обо мне</a></li>
         <li><a href="/ru/#contact">Контакты</a></li>
-        <li><a href="/apps/mapora/" class="lang-toggle">EN</a></li>
+        <li class="nav-langs"><a href="/apps/mapora/" lang="en" hreflang="en" class="lang-toggle" title="English">EN</a><a href="/it/apps/mapora/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a></li>
       </ul>
     </div>
   </nav>
@@ -97,6 +99,14 @@
     </nav>
   </div>
 
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Обзор</a>
+      <a href="support.html">Поддержка</a>
+      <a href="privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+
   <div class="app-hero">
     <div class="container">
       <div class="app-hero-inner">
@@ -106,7 +116,7 @@
         <div class="app-hero-meta">
           <h1>Mapora</h1>
           <p class="app-hero-subtitle">Закрась на карте все страны, где ты был, а остальной мир изучай в играх.</p>
-          <p class="text-secondary" style="margin-bottom: 16px;">Для iPhone и Android. В версии для Android есть карта путешествий, импорт из фото, медали и атлас, и она бесплатна. Игры, общие карты и Mapora Pro пока есть только на iPhone.</p>
+          <p class="app-hero-note">Для iPhone и Android. В версии для Android есть карта путешествий, импорт из фото, медали и атлас, и она бесплатна. Игры, общие карты и Mapora Pro пока есть только на iPhone.</p>
           <div class="app-badges">
             <a href="https://apps.apple.com/app/mapora/id6746750763" target="_blank" rel="noopener">
               <img src="/assets/images/badges/app-store-ru.svg" alt="Загрузите в App Store" height="48" />
@@ -120,116 +130,89 @@
     </div>
   </div>
 
-  <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Обзор</a>
-      <a href="support.html">Поддержка</a>
-      <a href="privacy.html">Конфиденциальность</a>
-    </nav>
-  </div>
-
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Скриншоты">
     <div class="container">
-      <p class="section-label">О приложении</p>
-      <h2 class="section-title">Карта всех твоих путешествий</h2>
-      <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; max-width: 620px;">
+      <div class="screenshots-row">
+        <img src="/assets/images/apps/mapora-screen-1-ru.webp?v=3" alt="3D-глобус с 30 посещёнными странами" width="540" height="1174" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/mapora-screen-2-ru.webp?v=3" alt="Импорт из фото нашёл 11 стран в галерее" width="540" height="1174" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/mapora-screen-3-ru.webp?v=3" alt="Экран игр с ежедневным челленджем «Угадай флаг»" width="540" height="1174" decoding="async" class="screenshot" />
+      </div>
+    </div>
+  </section>
+
+  <section class="app-about">
+    <div class="container">
+      <h2>Карта всех твоих путешествий</h2>
+      <p>
         Смотри, как посещённые страны загораются на 3D-глобусе. Отмечай города, регионы и штаты США, находи забытые поездки в своей галерее и изучай остальной мир в ежедневных играх по географии.
       </p>
-      <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; max-width: 620px; margin-top: 16px;">
+      <p>
         Маленький глобус Mapora покажет, что где находится, и поболеет за тебя в каждой игре.
       </p>
     </div>
   </section>
 
-  <section>
+  <section class="app-features">
     <div class="container">
-      <p class="section-label">Возможности</p>
-      <h2 class="section-title">Что внутри</h2>
-      <p class="section-subtitle">Отмечай свои поездки и узнавай мир в играх.</p>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">🌍</div>
-          <p class="feature-title">Твой мир на карте</p>
-          <p class="feature-desc">Отмечай посещённые страны и те, куда мечтаешь поехать, на 3D-глобусе или плоской карте. Смотри, сколько стран и континентов ты уже увидел, и добавляй год каждой поездки.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📸</div>
-          <p class="feature-title">Импорт из фото</p>
-          <p class="feature-desc">Mapora читает геометки фото прямо на телефоне и находит страны и города, где ты был, вместе с датами. Ничего не загружается, и ничего не добавляется без твоего «да».</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📍</div>
-          <p class="feature-title">Не только страны</p>
-          <p class="feature-desc">Отмечай каждый город. Регионы и области закрашиваются по твоим городам, штаты США, где ты был, видны на карте, а у регионов и городов есть свои гербы.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🎮</div>
-          <p class="feature-title">9 игр по географии</p>
-          <p class="feature-desc">Флаги, столицы, контуры стран, «Где я?» с панорамами 360°, «Больше или меньше», Битва городов, Пары 4×4, часовые пояса и другие. А ещё ежедневный челлендж, серии, XP и достижения. На iPhone.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🏅</div>
-          <p class="feature-title">Медали и челленджи</p>
-          <p class="feature-desc">Получай медали за регионы каждой страны и проходи челленджи вроде Route 66 и Альп.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📖</div>
-          <p class="feature-title">Атлас мира</p>
-          <p class="feature-desc">Все страны мира: флаг, столица, население, регион, фото и карты. На iPhone можно создавать свои карты и делиться ими с друзьями по QR-коду.</p>
-        </div>
+      <div class="app-panel">
+        <h2>Что внутри</h2>
+              <p>Отмечай свои поездки и узнавай мир в играх.</p>
+        <dl class="features">
+          <div>
+            <dt>Твой мир на карте</dt>
+            <dd>Отмечай посещённые страны и те, куда мечтаешь поехать, на 3D-глобусе или плоской карте. Смотри, сколько стран и континентов ты уже увидел, и добавляй год каждой поездки.</dd>
+          </div>
+          <div>
+            <dt>Импорт из фото</dt>
+            <dd>Mapora читает геометки фото прямо на телефоне и находит страны и города, где ты был, вместе с датами. Ничего не загружается, и ничего не добавляется без твоего «да».</dd>
+          </div>
+          <div>
+            <dt>Не только страны</dt>
+            <dd>Отмечай каждый город. Регионы и области закрашиваются по твоим городам, штаты США, где ты был, видны на карте, а у регионов и городов есть свои гербы.</dd>
+          </div>
+          <div>
+            <dt>9 игр по географии</dt>
+            <dd>Флаги, столицы, контуры стран, «Где я?» с панорамами 360°, «Больше или меньше», Битва городов, Пары 4×4, часовые пояса и другие. А ещё ежедневный челлендж, серии, XP и достижения. На iPhone.</dd>
+          </div>
+          <div>
+            <dt>Медали и челленджи</dt>
+            <dd>Получай медали за регионы каждой страны и проходи челленджи вроде Route 66 и Альп.</dd>
+          </div>
+          <div>
+            <dt>Атлас мира</dt>
+            <dd>Все страны мира: флаг, столица, население, регион, фото и карты. На iPhone можно создавать свои карты и делиться ими с друзьями по QR-коду.</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <!-- Screenshots -->
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">Скриншоты</p>
-      <h2 class="section-title">Посмотри</h2>
-      <p class="section-subtitle">Твой глобус, поездки из фото и ежедневные игры.</p>
-      <div class="screenshots-row">
-        <img src="/assets/images/apps/mapora-screen-1-ru.webp" alt="3D-глобус с 26 посещёнными странами" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/mapora-screen-2-ru.webp" alt="Импорт из фото нашёл 11 стран в галерее" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/mapora-screen-3-ru.webp" alt="Экран игр с ежедневным челленджем «Угадай флаг»" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
+      <div class="info-card">
+        <h2>Начать можно бесплатно</h2>
+        <p>Страны, игры и атлас бесплатны. На iPhone Mapora Pro — подписка по желанию: неограниченное число городов, импорт всех городов из фото сразу и неограниченные общие карты. Версия для Android бесплатна и без подписки.</p>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <p class="section-label">Mapora Pro</p>
-      <h2 class="section-title">Начать можно бесплатно</h2>
-      <p class="section-subtitle">Страны, игры и атлас бесплатны. На iPhone Mapora Pro — подписка по желанию: неограниченное число городов, импорт всех городов из фото сразу и неограниченные общие карты. Версия для Android бесплатна и без подписки.</p>
-    </div>
-  </section>
-
-  <!-- Tech Stack -->
-  <section>
-    <div class="container">
-      <p class="section-label">Стек</p>
-      <h2 class="section-title">Создано с</h2>
-      <div class="tech-list">
-        <span class="tech-pill">Swift</span>
-        <span class="tech-pill">SwiftUI</span>
-        <span class="tech-pill">MapKit</span>
-        <span class="tech-pill">RealityKit</span>
-        <span class="tech-pill">PhotoKit</span>
-        <span class="tech-pill">RevenueCat</span>
-        <span class="tech-pill">Firebase</span>
-        <span class="tech-pill">Kotlin</span>
-        <span class="tech-pill">Jetpack Compose</span>
-        <span class="tech-pill">Google Maps</span>
+      <div class="info-card">
+        <h2>Твои поездки остаются на телефоне</h2>
+        <p>Без аккаунта. Фото проверяются на устройстве и никуда не загружаются, а твоя карта хранится на телефоне. Mapora использует анонимную аналитику и отчёты о сбоях, чтобы улучшать приложение.</p>
+        <a href="privacy.html" class="btn btn-secondary">Политика конфиденциальности</a>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <p class="section-label">Конфиденциальность</p>
-      <h2 class="section-title">Твои поездки остаются на телефоне</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">Без аккаунта. Фото проверяются на устройстве и никуда не загружаются, а твоя карта хранится на телефоне. Mapora использует анонимную аналитику и отчёты о сбоях, чтобы улучшать приложение.</p>
-      <a href="privacy.html" class="btn btn-secondary">Политика конфиденциальности</a>
+      <div class="info-card">
+        <h2>Создано с</h2>
+        <div class="tech-list">
+          <span class="tech-pill">Swift</span>
+          <span class="tech-pill">SwiftUI</span>
+          <span class="tech-pill">MapKit</span>
+          <span class="tech-pill">RealityKit</span>
+          <span class="tech-pill">PhotoKit</span>
+          <span class="tech-pill">RevenueCat</span>
+          <span class="tech-pill">Firebase</span>
+          <span class="tech-pill">Kotlin</span>
+          <span class="tech-pill">Jetpack Compose</span>
+          <span class="tech-pill">Google Maps</span>
+        </div>
+      </div>
     </div>
   </section>
 

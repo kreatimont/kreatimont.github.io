@@ -5,16 +5,27 @@
   <!-- ─── Homepage ─── -->
   <url>
     <loc>https://kreatimont.com/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/" />
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kreatimont.com/ru/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <loc>https://kreatimont.com/it/</loc>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/ru/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/" />
     <priority>0.8</priority>
@@ -23,16 +34,27 @@
   <!-- ─── Experience ─── -->
   <url>
     <loc>https://kreatimont.com/experience.html</loc>
-    <lastmod>2026-05-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/experience.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/experience.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/experience.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/experience.html" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/it/experience.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/experience.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/experience.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/experience.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/experience.html" />
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kreatimont.com/ru/experience.html</loc>
-    <lastmod>2026-05-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/experience.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/experience.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/experience.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/experience.html" />
     <priority>0.6</priority>
@@ -41,16 +63,29 @@
   <!-- ─── Mapora ─── -->
   <url>
     <loc>https://kreatimont.com/apps/mapora/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/mapora/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/mapora/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/mapora/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/it/apps/mapora/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/mapora/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/mapora/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/mapora/" />
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kreatimont.com/ru/apps/mapora/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/mapora/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/mapora/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/mapora/" />
     <priority>0.6</priority>
   </url>
   <url>
@@ -77,7 +112,18 @@
   <!-- ─── Teso ─── -->
   <url>
     <loc>https://kreatimont.com/apps/teso/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/teso/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/teso/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/teso/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/it/apps/teso/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/teso/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/teso/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/teso/" />
     <priority>0.8</priority>
   </url>
   <url>
@@ -94,16 +140,29 @@
   <!-- ─── Cosmos Pic ─── -->
   <url>
     <loc>https://kreatimont.com/apps/cosmos-pic/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/cosmos-pic/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/cosmos-pic/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/cosmos-pic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/cosmos-pic/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/it/apps/cosmos-pic/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/cosmos-pic/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/cosmos-pic/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/cosmos-pic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/cosmos-pic/" />
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kreatimont.com/ru/apps/cosmos-pic/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/cosmos-pic/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/cosmos-pic/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/cosmos-pic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/cosmos-pic/" />
     <priority>0.6</priority>
   </url>
   <url>
@@ -152,16 +211,29 @@
   <!-- ─── City Transport ─── -->
   <url>
     <loc>https://kreatimont.com/apps/city-transport/</loc>
-    <lastmod>2026-05-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/city-transport/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/city-transport/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/city-transport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/city-transport/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/it/apps/city-transport/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/city-transport/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/city-transport/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/city-transport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/city-transport/" />
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kreatimont.com/ru/apps/city-transport/</loc>
-    <lastmod>2026-05-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/city-transport/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/city-transport/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/city-transport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/city-transport/" />
     <priority>0.6</priority>
   </url>
   <url>
@@ -188,16 +260,29 @@
   <!-- ─── Symbols ─── -->
   <url>
     <loc>https://kreatimont.com/apps/symbols/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/symbols/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/symbols/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/symbols/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/symbols/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/it/apps/symbols/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/symbols/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/symbols/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/symbols/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/symbols/" />
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kreatimont.com/ru/apps/symbols/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/symbols/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/symbols/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/symbols/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/symbols/" />
     <priority>0.6</priority>
   </url>
   <url>
@@ -214,7 +299,18 @@
   <!-- ─── Oggi Sciopero ─── -->
   <url>
     <loc>https://kreatimont.com/apps/sciopero/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/sciopero/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/sciopero/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/sciopero/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/it/apps/sciopero/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/sciopero/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/sciopero/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/sciopero/" />
     <priority>0.8</priority>
   </url>
   <url>
@@ -231,7 +327,18 @@
   <!-- ─── Drevo ─── -->
   <url>
     <loc>https://kreatimont.com/apps/drevo/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/drevo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/drevo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/drevo/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kreatimont.com/it/apps/drevo/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/drevo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/drevo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/drevo/" />
     <priority>0.8</priority>
   </url>
   <url>

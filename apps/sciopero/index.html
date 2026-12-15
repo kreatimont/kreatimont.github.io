@@ -6,6 +6,9 @@
   <title>Oggi Sciopero — Italy Strike Calendar for iPhone &amp; Android</title>
   <meta name="description" content="Is there a strike today? Oggi Sciopero is the calendar of transport strikes in Italy: trains, metro, buses, flights, ferries and more, with strike hours, guaranteed service windows and reminders. For iPhone and Android." />
   <link rel="canonical" href="https://kreatimont.com/apps/sciopero/" />
+  <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/sciopero/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/sciopero/" />
+  <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/sciopero/" />
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Alexandr Nadtoka" />
@@ -14,6 +17,7 @@
   <meta property="og:url" content="https://kreatimont.com/apps/sciopero/" />
   <meta property="og:image" content="https://kreatimont.com/assets/images/og-image.jpg?v=3" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Oggi Sciopero — Italy Strike Calendar" />
@@ -25,7 +29,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -63,7 +67,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #a74246">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <nav aria-label="Primary">
@@ -78,6 +82,7 @@
         <li><a href="/#apps">Apps</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
+        <li class="nav-langs"><a href="/it/apps/sciopero/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a></li>
       </ul>
     </div>
   </nav>
@@ -90,6 +95,14 @@
       <a href="/#apps">Apps</a>
       <span>/</span>
       <span>Oggi Sciopero</span>
+    </nav>
+  </div>
+
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
     </nav>
   </div>
 
@@ -115,105 +128,94 @@
     </div>
   </div>
 
-  <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Overview</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
-  </div>
-
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Screenshots">
     <div class="container">
-      <p class="section-label">About</p>
-      <h2 class="section-title">Know before you travel</h2>
-      <p class="section-subtitle">
+      <div class="screenshots-row">
+        <img src="/assets/images/apps/sciopero-screen-1.webp" alt="Oggi Sciopero home screen showing today's strikes" width="540" height="1174" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/sciopero-screen-2.webp" alt="Map of Italy with the regions affected by a strike" width="540" height="1174" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/sciopero-screen-3.webp" alt="Metro lines with their strike status" width="540" height="1174" decoding="async" class="screenshot" />
+      </div>
+    </div>
+  </section>
+
+  <section class="app-about">
+    <div class="container">
+      <h2>Know before you travel</h2>
+      <p>
         Oggi Sciopero is the calendar of transport strikes in Italy: trains, metro, buses, trams,
         flights, ferries and taxis. See the strike hours and guaranteed service windows for the
         regions you travel in, check your metro lines, and get a reminder the evening before.
       </p>
+    </div>
+  </section>
 
-      <p class="section-label">Features</p>
-      <h2 class="section-title" style="font-size: 1.5rem; margin-bottom: 24px;">What's Inside</h2>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">📅</div>
-          <p class="feature-title">Today's &amp; Upcoming Strikes</p>
-          <p class="feature-desc">Open the app and see right away whether there's a strike today and what's coming up. Each strike shows the sector, the company, the hours and the area.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📍</div>
-          <p class="feature-title">Your Regions</p>
-          <p class="feature-desc">Pick the regions you care about and see their local strikes together with nationwide ones. General strikes are always included.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🚇</div>
-          <p class="feature-title">Your Metro Lines</p>
-          <p class="feature-desc">Follow metro lines in Milan, Rome, Naples, Turin, Genoa, Brescia and Catania: M1, Line A and all the others. Each line shows the status of the company that runs it, so you know at a glance if it runs.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🕒</div>
-          <p class="feature-title">Strike Hours &amp; Guaranteed Service</p>
-          <p class="feature-desc">The day timeline shows strike hours and the guaranteed service windows (fasce di garanzia). The official text is one tap away.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🗺️</div>
-          <p class="feature-title">Strike Map</p>
-          <p class="feature-desc">A detailed map highlights the affected areas, region by region.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔔</div>
-          <p class="feature-title">Reminders</p>
-          <p class="feature-desc">Strikes must be announced at least 10 days ahead, so there's time to plan. Get a reminder the evening before and the morning of a strike, at times you choose.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">↩️</div>
-          <p class="feature-title">Revoked Strikes</p>
-          <p class="feature-desc">Strikes can be called off at the last minute. The app flags revoked strikes and keeps them visible for a few days.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📴</div>
-          <p class="feature-title">Works Offline</p>
-          <p class="feature-desc">The latest update stays saved on your phone, so you can check it without a connection.</p>
-        </div>
+  <section class="app-features">
+    <div class="container">
+      <div class="app-panel">
+        <h2>What's Inside</h2>
+        <dl class="features">
+          <div>
+            <dt>Today's &amp; Upcoming Strikes</dt>
+            <dd>Open the app and see right away whether there's a strike today and what's coming up. Each strike shows the sector, the company, the hours and the area.</dd>
+          </div>
+          <div>
+            <dt>Your Regions</dt>
+            <dd>Pick the regions you care about and see their local strikes together with nationwide ones. General strikes are always included.</dd>
+          </div>
+          <div>
+            <dt>Your Metro Lines</dt>
+            <dd>Follow metro lines in Milan, Rome, Naples, Turin, Genoa, Brescia and Catania: M1, Line A and all the others. Each line shows the status of the company that runs it, so you know at a glance if it runs.</dd>
+          </div>
+          <div>
+            <dt>Strike Hours &amp; Guaranteed Service</dt>
+            <dd>The day timeline shows strike hours and the guaranteed service windows (fasce di garanzia). The official text is one tap away.</dd>
+          </div>
+          <div>
+            <dt>Strike Map</dt>
+            <dd>A detailed map highlights the affected areas, region by region.</dd>
+          </div>
+          <div>
+            <dt>Reminders</dt>
+            <dd>Strikes must be announced at least 10 days ahead, so there's time to plan. Get a reminder the evening before and the morning of a strike, at times you choose.</dd>
+          </div>
+          <div>
+            <dt>Revoked Strikes</dt>
+            <dd>Strikes can be called off at the last minute. The app flags revoked strikes and keeps them visible for a few days.</dd>
+          </div>
+          <div>
+            <dt>Works Offline</dt>
+            <dd>The latest update stays saved on your phone, so you can check it without a connection.</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">Data</p>
-      <h2 class="section-title">Where the data comes from</h2>
-      <p class="section-subtitle">
-        Strike data comes from the public calendar of the Commissione di Garanzia Sciopero (CGSSE),
-        collected by the <a href="https://github.com/ondata/liberiamoli-tutti" target="_blank" rel="noopener">onData</a> project.
-        Oggi Sciopero is an independent app and isn't affiliated with the Commission or any transport operator.
-        Always check with your operator before you travel.
-      </p>
-    </div>
-  </section>
-
-  <!-- Tech Stack -->
-  <section>
-    <div class="container">
-      <p class="section-label">Stack</p>
-      <h2 class="section-title">Built with</h2>
-      <div class="tech-list">
-        <span class="tech-pill">Swift</span>
-        <span class="tech-pill">SwiftUI</span>
-        <span class="tech-pill">Kotlin</span>
-        <span class="tech-pill">Jetpack Compose</span>
+      <div class="info-card">
+        <h2>Where the data comes from</h2>
+        <p>
+          Strike data comes from the public calendar of the Commissione di Garanzia Sciopero (CGSSE),
+          collected by the <a href="https://github.com/ondata/liberiamoli-tutti" target="_blank" rel="noopener">onData</a> project.
+          Oggi Sciopero is an independent app and isn't affiliated with the Commission or any transport operator.
+          Always check with your operator before you travel.
+        </p>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <p class="section-label">Privacy</p>
-      <h2 class="section-title">No accounts, no tracking</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">No ads, no analytics and no location access. Your settings stay on your device.</p>
-      <a href="privacy.html" class="btn btn-secondary">Read Full Privacy Policy</a>
+      <div class="info-card">
+        <h2>No accounts, no tracking</h2>
+        <p>No ads, no analytics and no location access. Your settings stay on your device.</p>
+        <a href="privacy.html" class="btn btn-secondary">Read Full Privacy Policy</a>
+      </div>
+      <div class="info-card">
+        <h2>Built with</h2>
+        <div class="tech-list">
+          <span class="tech-pill">Swift</span>
+          <span class="tech-pill">SwiftUI</span>
+          <span class="tech-pill">Kotlin</span>
+          <span class="tech-pill">Jetpack Compose</span>
+        </div>
+      </div>
     </div>
   </section>
 

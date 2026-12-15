@@ -15,6 +15,7 @@
   <meta property="og:image" content="https://kreatimont.com/assets/images/apps/my-clients-og.jpg" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="My Clients — записи, доход и учёт клиентов" />
@@ -26,7 +27,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -66,7 +67,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #0080f6">
   <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 
   <!-- Nav -->
@@ -82,7 +83,7 @@
         <li><a href="/ru/#apps">Приложения</a></li>
         <li><a href="/ru/#about">Обо мне</a></li>
         <li><a href="/ru/#contact">Контакты</a></li>
-        <li><a href="/apps/my-clients/" class="lang-toggle">EN</a></li>
+        <li class="nav-langs"><a href="/apps/my-clients/" lang="en" hreflang="en" class="lang-toggle" title="English">EN</a><a href="/it/apps/my-clients/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a></li>
       </ul>
     </div>
   </nav>
@@ -99,7 +100,16 @@
     </nav>
   </div>
 
-  <!-- App Hero -->
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Обзор</a>
+      <a href="support.html">Поддержка</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="terms.html">Условия использования</a>
+      <a href="https://myclients.work/ru/" target="_blank" rel="noopener">Сайт ↗</a>
+    </nav>
+  </div>
+
   <div class="app-hero">
     <div class="container">
       <div class="app-hero-inner">
@@ -117,121 +127,84 @@
               <img src="/assets/images/badges/google-play-ru.svg" alt="Доступно в Google Play" height="48" />
             </a>
           </div>
-          <p style="margin-top: 16px;"><a href="https://myclients.work/ru/" target="_blank" rel="noopener" class="btn btn-primary">Перейти на myclients.work ↗</a></p>
+          <p class="app-hero-site"><a href="https://myclients.work/ru/" target="_blank" rel="noopener">Перейти на myclients.work ↗</a></p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Stats -->
-  <div class="app-stats">
-    <div class="app-stats-row">
-      <div class="app-stat">
-        <div class="app-stat-value">25K</div>
-        <div class="app-stat-label">Активных пользователей в месяц</div>
-      </div>
-      <div class="app-stat">
-        <div class="app-stat-value">4.9★</div>
-        <div class="app-stat-label">Рейтинг в App Store</div>
-      </div>
-      <div class="app-stat">
-        <div class="app-stat-value">20</div>
-        <div class="app-stat-label">Языков</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Page Nav -->
   <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Обзор</a>
-      <a href="support.html">Поддержка</a>
-      <a href="privacy.html">Политика конфиденциальности</a>
-      <a href="terms.html">Условия использования</a>
-      <a href="https://myclients.work/ru/" target="_blank" rel="noopener">Сайт ↗</a>
-    </nav>
+    <dl class="app-stats">
+      <div><dt>Активных пользователей в месяц</dt><dd>25K</dd></div>
+      <div><dt>Рейтинг в App Store</dt><dd>4.9★</dd></div>
+      <div><dt>Языков</dt><dd>20</dd></div>
+    </dl>
   </div>
 
-  <!-- Features -->
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Скриншоты">
     <div class="container">
-      <p class="section-label">Возможности</p>
-      <h2 class="section-title">Всё необходимое, ничего лишнего.</h2>
-      <p class="section-subtitle">My Clients создан для самозанятых, которым нужен чистый и быстрый способ управлять работой — без сложностей и ежемесячных платежей.</p>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">👤</div>
-          <p class="feature-title">Карточки клиентов</p>
-          <p class="feature-desc">Храните имена, контакты, заметки и полную историю визитов каждого клиента. Повторная запись в одно касание: звонок, сообщение или Instagram.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📅</div>
-          <p class="feature-title">Записи и напоминания</p>
-          <p class="feature-desc">Создавайте записи с услугой, ценой и временем и получайте автоматические напоминания — от 30 минут до суток.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">💰</div>
-          <p class="feature-title">Доход и расходы</p>
-          <p class="feature-desc">Отслеживайте доход за любой период, ведите расходы по категориям и видите чистую прибыль. Предоплаты и 28 валют.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📊</div>
-          <p class="feature-title">Статистика и отчёты</p>
-          <p class="feature-desc">Наглядные графики дохода, сравнение периодов и цели по доходу. Экспорт отчётов в PDF и CSV.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🧩</div>
-          <p class="feature-title">Виджеты на главном экране</p>
-          <p class="feature-desc">Записи на сегодня и доход за месяц одним взглядом — прямо на главном экране.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🌍</div>
-          <p class="feature-title">20 языков и темы</p>
-          <p class="feature-desc">Светлая, тёмная или системная тема, акцентные цвета и 20 языков интерфейса. Настройте под себя.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Screenshots -->
-  <section>
-    <div class="container">
-      <p class="section-label">Скриншоты</p>
-      <h2 class="section-title">Посмотри</h2>
-      <p class="section-subtitle">Чистый нативный интерфейс — от расписания на день до статистики дохода и истории клиента.</p>
       <div class="screenshots-row">
-        <img src="/assets/images/apps/my-clients-screen-1-ru.webp" alt="My Clients — записи на день с услугами и ценами" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/my-clients-screen-2-ru.webp" alt="My Clients — статистика дохода за месяц и цель" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/my-clients-screen-3-ru.webp" alt="My Clients — полная история визитов клиента" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/my-clients-screen-1-ru.webp?v=2" alt="My Clients — записи на день с услугами и ценами" width="540" height="1171" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/my-clients-screen-2-ru.webp?v=2" alt="My Clients — статистика дохода за месяц и цель" width="540" height="1171" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/my-clients-screen-3-ru.webp?v=2" alt="My Clients — полная история визитов клиента" width="540" height="1171" decoding="async" class="screenshot" />
       </div>
     </div>
   </section>
 
-  <!-- Tech Stack -->
-  <section>
+  <section class="app-features">
     <div class="container">
-      <p class="section-label">Стек</p>
-      <h2 class="section-title">Создано с</h2>
-      <div class="tech-list">
-        <span class="tech-pill">Swift</span>
-        <span class="tech-pill">UIKit</span>
-        <span class="tech-pill">SnapKit</span>
-        <span class="tech-pill">Core Data</span>
-        <span class="tech-pill">Kotlin</span>
-        <span class="tech-pill">Jetpack Compose</span>
-        <span class="tech-pill">Room</span>
+      <div class="app-panel">
+        <h2>Всё необходимое, ничего лишнего.</h2>
+              <p>My Clients создан для самозанятых, которым нужен чистый и быстрый способ управлять работой.</p>
+        <dl class="features">
+          <div>
+            <dt>Карточки клиентов</dt>
+            <dd>Храните имена, контакты, заметки и полную историю визитов каждого клиента. Повторная запись в одно касание: звонок, сообщение или Instagram.</dd>
+          </div>
+          <div>
+            <dt>Записи и напоминания</dt>
+            <dd>Создавайте записи с услугой, ценой и временем и получайте автоматические напоминания — от 30 минут до суток.</dd>
+          </div>
+          <div>
+            <dt>Доход и расходы</dt>
+            <dd>Отслеживайте доход за любой период, ведите расходы по категориям и видите чистую прибыль. Предоплаты и 28 валют.</dd>
+          </div>
+          <div>
+            <dt>Статистика и отчёты</dt>
+            <dd>Наглядные графики дохода, сравнение периодов и цели по доходу. Экспорт отчётов в PDF и CSV.</dd>
+          </div>
+          <div>
+            <dt>Виджеты на главном экране</dt>
+            <dd>Записи на сегодня и доход за месяц одним взглядом — прямо на главном экране.</dd>
+          </div>
+          <div>
+            <dt>20 языков и темы</dt>
+            <dd>Светлая, тёмная или системная тема, акцентные цвета и 20 языков интерфейса. Настройте под себя.</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <!-- Privacy callout -->
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">Конфиденциальность</p>
-      <h2 class="section-title">Ваши данные не покидают телефон.</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">My Clients хранит все данные локально на устройстве. Без облачной синхронизации, без аккаунтов, без передачи третьим лицам — никогда.</p>
-      <a href="privacy.html" class="btn btn-secondary">Читать политику конфиденциальности</a>
+      <div class="info-card">
+        <h2>Данные клиентов остаются у вас</h2>
+        <p>Без аккаунта и регистрации. Записи о клиентах хранятся на вашем устройстве и, если захотите, в вашем iCloud или резервной копии Google.</p>
+        <a href="privacy.html" class="btn btn-secondary">Читать политику конфиденциальности</a>
+      </div>
+      <div class="info-card">
+        <h2>Создано с</h2>
+        <div class="tech-list">
+          <span class="tech-pill">Swift</span>
+          <span class="tech-pill">UIKit</span>
+          <span class="tech-pill">SnapKit</span>
+          <span class="tech-pill">Core Data</span>
+          <span class="tech-pill">Kotlin</span>
+          <span class="tech-pill">Jetpack Compose</span>
+          <span class="tech-pill">Room</span>
+        </div>
+      </div>
     </div>
   </section>
 

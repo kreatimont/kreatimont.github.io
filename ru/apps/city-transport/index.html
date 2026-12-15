@@ -7,6 +7,7 @@
   <meta name="description" content="Отслеживай общественный транспорт в реальном времени в 70+ городах 15 стран Европы. Доступно в App Store и Google Play." />
   <link rel="canonical" href="https://kreatimont.com/ru/apps/city-transport/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/city-transport/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/city-transport/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/city-transport/" />
   <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/city-transport/" />
   <!-- Open Graph -->
@@ -18,6 +19,7 @@
   <meta property="og:image" content="https://kreatimont.com/assets/images/apps/city-transport-og.jpg" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="City Transport — GPS-трекер общественного транспорта" />
@@ -29,7 +31,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -65,7 +67,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #2b52a8">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <nav aria-label="Primary">
@@ -80,7 +82,7 @@
         <li><a href="/ru/#apps">Приложения</a></li>
         <li><a href="/ru/#about">Обо мне</a></li>
         <li><a href="/ru/#contact">Контакты</a></li>
-        <li><a href="/apps/city-transport/" class="lang-toggle">EN</a></li>
+        <li class="nav-langs"><a href="/apps/city-transport/" lang="en" hreflang="en" class="lang-toggle" title="English">EN</a><a href="/it/apps/city-transport/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a></li>
       </ul>
     </div>
   </nav>
@@ -96,6 +98,14 @@
     </nav>
   </div>
 
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Обзор</a>
+      <a href="support.html">Поддержка</a>
+      <a href="privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+
   <div class="app-hero">
     <div class="container">
       <div class="app-hero-inner">
@@ -105,7 +115,7 @@
         <div class="app-hero-meta">
           <h1>City Transport</h1>
           <p class="app-hero-subtitle">GPS-трекинг общественного транспорта в реальном времени в 70+ городах 15 стран Европы.</p>
-          <p class="text-secondary" style="margin-bottom: 16px;">Для iPhone и Android. Версия для Android охватывает 44 города Украины.</p>
+          <p class="app-hero-note">Для iPhone и Android. Версия для Android охватывает 44 города Украины.</p>
           <div class="app-badges">
             <a href="https://apps.apple.com/app/id1445904986" target="_blank" rel="noopener">
               <img src="/assets/images/badges/app-store-ru.svg" alt="Загрузите в App Store" height="48" />
@@ -120,120 +130,87 @@
   </div>
 
   <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Обзор</a>
-      <a href="support.html">Поддержка</a>
-      <a href="privacy.html">Конфиденциальность</a>
-    </nav>
+    <dl class="app-stats">
+      <div><dt>Рейтинг в App Store</dt><dd>4.7</dd></div>
+      <div><dt>Городов</dt><dd>70+</dd></div>
+      <div><dt>Стран</dt><dd>15</dd></div>
+    </dl>
   </div>
 
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Скриншоты">
     <div class="container">
-      <p class="section-label">О приложении</p>
-      <h2 class="section-title">Знай, где твой транспорт</h2>
-      <p class="section-subtitle">
+      <div class="screenshots-row">
+        <img src="/assets/images/apps/city-transport-screen-1-ru.webp" alt="City Transport — карта транспорта в реальном времени" width="540" height="1171" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/city-transport-screen-2-ru.webp" alt="City Transport — время прибытия на остановке" width="540" height="1171" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/city-transport-screen-3-ru.webp" alt="City Transport — города Украины и Европы" width="540" height="1171" decoding="async" class="screenshot" />
+      </div>
+    </div>
+  </section>
+
+  <section class="app-about">
+    <div class="container">
+      <h2>Знай, где твой транспорт</h2>
+      <p>
         City Transport показывает на карте местоположение автобусов, трамваев, троллейбусов и маршруток
         в реальном времени — в 70+ городах 15 стран Европы: от Киева и Львова до Рима,
         Варшавы, Берлина и Амстердама.
       </p>
+    </div>
+  </section>
 
-      <p class="section-label">Возможности</p>
-      <h2 class="section-title" style="font-size: 1.5rem; margin-bottom: 24px;">Что внутри</h2>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">📍</div>
-          <p class="feature-title">Трекинг в реальном времени</p>
-          <p class="feature-desc">Видите позиции транспорта на карте, обновляемые с заданным интервалом — или вручную в любой момент.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🗺️</div>
-          <p class="feature-title">70+ городов Европы</p>
-          <p class="feature-desc">От Киева, Львова и Харькова до Рима, Варшавы, Берлина и Амстердама — онлайн-трекинг в 15 странах Европы.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🕒</div>
-          <p class="feature-title">Время прибытия</p>
-          <p class="feature-desc">Нажмите на остановку, чтобы увидеть приближающиеся маршруты и время до их прибытия.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🎨</div>
-          <p class="feature-title">Три темы оформления</p>
-          <p class="feature-desc">Выберите удобную тему — светлую, тёмную или системную — для комфортного использования в любое время.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">⚙️</div>
-          <p class="feature-title">Настраиваемые обновления</p>
-          <p class="feature-desc">Задайте интервал обновления или переключитесь в ручной режим, а геолокацию включайте по желанию, чтобы центрировать карту на себе.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🧭</div>
-          <p class="feature-title">Поиск маршрута</p>
-          <p class="feature-desc">Постройте поездку между двумя точками и сравните маршруты по времени в пути и числу пересадок.</p>
-        </div>
+  <section class="app-features">
+    <div class="container">
+      <div class="app-panel">
+        <h2>Что внутри</h2>
+        <dl class="features">
+          <div>
+            <dt>Трекинг в реальном времени</dt>
+            <dd>Видите позиции транспорта на карте, обновляемые с заданным интервалом — или вручную в любой момент.</dd>
+          </div>
+          <div>
+            <dt>70+ городов Европы</dt>
+            <dd>От Киева, Львова и Харькова до Рима, Варшавы, Берлина и Амстердама — онлайн-трекинг в 15 странах Европы.</dd>
+          </div>
+          <div>
+            <dt>Время прибытия</dt>
+            <dd>Нажмите на остановку, чтобы увидеть приближающиеся маршруты и время до их прибытия.</dd>
+          </div>
+          <div>
+            <dt>Три темы оформления</dt>
+            <dd>Выберите удобную тему — светлую, тёмную или системную — для комфортного использования в любое время.</dd>
+          </div>
+          <div>
+            <dt>Настраиваемые обновления</dt>
+            <dd>Задайте интервал обновления или переключитесь в ручной режим, а геолокацию включайте по желанию, чтобы центрировать карту на себе.</dd>
+          </div>
+          <div>
+            <dt>Поиск маршрута</dt>
+            <dd>Постройте поездку между двумя точками и сравните маршруты по времени в пути и числу пересадок.</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">Рейтинг</p>
-      <h2 class="section-title">Доверие пассажиров</h2>
-      <div style="display:flex; gap: 32px; flex-wrap: wrap; align-items: center;">
-        <div class="stat-card" style="min-width: 140px;">
-          <div class="stat-value">4.7</div>
-          <div class="stat-label">Рейтинг в App Store</div>
-        </div>
-        <div class="stat-card" style="min-width: 140px;">
-          <div class="stat-value">70+</div>
-          <div class="stat-label">Городов</div>
-        </div>
-        <div class="stat-card" style="min-width: 140px;">
-          <div class="stat-value">15</div>
-          <div class="stat-label">Стран</div>
+      <div class="info-card">
+        <h2>Ваша геолокация — ваш выбор</h2>
+        <p>Геолокация необязательна и не покидает ваше устройство. Приложение полностью работает без неё. О рекламе и анонимной аналитике — в политике конфиденциальности.</p>
+        <a href="privacy.html" class="btn btn-secondary">Политика конфиденциальности</a>
+      </div>
+      <div class="info-card">
+        <h2>Создано с</h2>
+        <div class="tech-list">
+          <span class="tech-pill">Swift</span>
+          <span class="tech-pill">UIKit</span>
+          <span class="tech-pill">SnapKit</span>
+          <span class="tech-pill">MapKit</span>
+          <span class="tech-pill">Kotlin</span>
+          <span class="tech-pill">Jetpack Compose</span>
+          <span class="tech-pill">Google Maps</span>
         </div>
       </div>
-    </div>
-  </section>
-
-
-  <!-- Screenshots -->
-  <section>
-    <div class="container">
-      <p class="section-label">Скриншоты</p>
-      <h2 class="section-title">Посмотри</h2>
-      <p class="section-subtitle">От живой карты до времени прибытия и покрытия по всей Европе.</p>
-      <div class="screenshots-row">
-        <img src="/assets/images/apps/city-transport-screen-1-ru.webp" alt="City Transport — карта транспорта в реальном времени" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/city-transport-screen-2-ru.webp" alt="City Transport — время прибытия на остановке" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/city-transport-screen-3-ru.webp" alt="City Transport — города Украины и Европы" width="540" height="1171" loading="lazy" decoding="async" class="screenshot" />
-      </div>
-    </div>
-  </section>
-
-  <!-- Tech Stack -->
-  <section>
-    <div class="container">
-      <p class="section-label">Стек</p>
-      <h2 class="section-title">Создано с</h2>
-      <div class="tech-list">
-        <span class="tech-pill">Swift</span>
-        <span class="tech-pill">UIKit</span>
-        <span class="tech-pill">SnapKit</span>
-        <span class="tech-pill">MapKit</span>
-        <span class="tech-pill">Kotlin</span>
-        <span class="tech-pill">Jetpack Compose</span>
-        <span class="tech-pill">Google Maps</span>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <p class="section-label">Конфиденциальность</p>
-      <h2 class="section-title">Ваша геолокация — ваш выбор</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">Геолокация необязательна и не покидает ваше устройство. Приложение полностью работает без неё. О рекламе и анонимной аналитике — в политике конфиденциальности.</p>
-      <a href="privacy.html" class="btn btn-secondary">Политика конфиденциальности</a>
     </div>
   </section>
 

@@ -7,6 +7,7 @@
   <meta name="description" content="Красивые шрифты, каомодзи и более 26 000 символов Юникода — копирование в одно касание. Для iPhone, iPad, Mac и Android." />
   <link rel="canonical" href="https://kreatimont.com/ru/apps/symbols/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/symbols/" />
+  <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/symbols/" />
   <link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/symbols/" />
   <link rel="alternate" hreflang="x-default" href="https://kreatimont.com/apps/symbols/" />
   <!-- Open Graph -->
@@ -18,6 +19,7 @@
   <meta property="og:image" content="https://kreatimont.com/assets/images/apps/symbols-og.jpg" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Symbols: шрифты и клавиатура" />
@@ -29,7 +31,7 @@
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -66,7 +68,7 @@
   </script>
   <script src="/assets/js/main.js" defer></script>
 </head>
-<body>
+<body class="app" style="--tint: #f37421">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <nav aria-label="Primary">
@@ -81,7 +83,7 @@
         <li><a href="/ru/#apps">Приложения</a></li>
         <li><a href="/ru/#about">Обо мне</a></li>
         <li><a href="/ru/#contact">Контакты</a></li>
-        <li><a href="/apps/symbols/" class="lang-toggle">EN</a></li>
+        <li class="nav-langs"><a href="/apps/symbols/" lang="en" hreflang="en" class="lang-toggle" title="English">EN</a><a href="/it/apps/symbols/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a></li>
       </ul>
     </div>
   </nav>
@@ -94,6 +96,15 @@
       <a href="/ru/#apps">Приложения</a>
       <span>/</span>
       <span>Symbols</span>
+    </nav>
+  </div>
+
+  <div class="container">
+    <nav class="page-nav" aria-label="App sections">
+      <a href="index.html" class="active">Обзор</a>
+      <a href="support.html">Поддержка</a>
+      <a href="https://symbols-keyboard.app/privacy">Конфиденциальность</a>
+      <a href="https://symbols-keyboard.app" target="_blank" rel="noopener">Сайт ↗</a>
     </nav>
   </div>
 
@@ -114,53 +125,41 @@
               <img src="/assets/images/badges/google-play-ru.svg" alt="Доступно в Google Play" height="48" />
             </a>
           </div>
-          <p style="margin-top: 16px;"><a href="https://symbols-keyboard.app" class="btn btn-primary">Перейти на symbols-keyboard.app ↗</a></p>
+          <p class="app-hero-site"><a href="https://symbols-keyboard.app">Перейти на symbols-keyboard.app ↗</a></p>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Обзор</a>
-      <a href="support.html">Поддержка</a>
-      <a href="https://symbols-keyboard.app/privacy">Конфиденциальность</a>
-      <a href="https://symbols-keyboard.app" target="_blank" rel="noopener">Сайт ↗</a>
-    </nav>
-  </div>
-
-  <section style="border-top: none; padding-top: 0;">
+  <section class="app-gallery" aria-label="Скриншоты">
     <div class="container">
-      <p class="section-label">О приложении</p>
-      <h2 class="section-title">Шрифты, символы и каомодзи</h2>
-      <p class="section-subtitle" style="margin-bottom: 24px;">Сделайте био, посты и сообщения заметнее, а любой спецсимвол копируйте одним касанием.</p>
+      <div class="screenshots-row">
+        <img src="/assets/images/apps/symbols-screen-1-ru.webp" alt="Сетка символов с избранным и стрелками, копирование одним касанием" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/symbols-screen-2-ru.webp" alt="Стильный текст: имя жирным, курсивом и рукописным шрифтом" width="540" height="1173" decoding="async" class="screenshot" />
+        <img src="/assets/images/apps/symbols-screen-3-ru.webp" alt="Клавиатура Symbols в другом приложении" width="540" height="1173" decoding="async" class="screenshot" />
+      </div>
+    </div>
+  </section>
+
+  <section class="app-about">
+    <div class="container">
+      <h2>Шрифты, символы и каомодзи</h2>
+      <p>Сделайте био, посты и сообщения заметнее, а любой спецсимвол копируйте одним касанием.</p>
       <div class="tech-list">
         <span class="tech-pill">23 стиля текста</span>
         <span class="tech-pill">80+ каомодзи</span>
         <span class="tech-pill">26 000+ символов</span>
         <span class="tech-pill">Клавиатура Symbols</span>
       </div>
-      <p style="margin-top: 32px;"><a href="https://symbols-keyboard.app" class="btn btn-primary">Попробовать стильный текст на symbols-keyboard.app ↗</a></p>
+      <p><a href="https://symbols-keyboard.app" class="btn btn-primary">Попробовать стильный текст на symbols-keyboard.app ↗</a></p>
     </div>
   </section>
 
-  <section>
+  <section class="app-info">
     <div class="container">
-      <p class="section-label">Новое</p>
-      <h2 class="section-title">Поиск по смыслу</h2>
-      <p class="section-subtitle">Напишите, что имеете в виду, например «готово», «деньги» или «уют», на любом языке, и Apple Intelligence подберёт подходящие символы прямо на устройстве. Открывайте поиск, стильный текст или каомодзи из Пункта управления, с экрана блокировки или кнопкой действия.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <p class="section-label">Скриншоты</p>
-      <h2 class="section-title">Посмотрите</h2>
-      <p class="section-subtitle">Все символы, стили текста и клавиатура Symbols.</p>
-      <div class="screenshots-row">
-        <img src="/assets/images/apps/symbols-screen-1-ru.webp" alt="Сетка символов с избранным и стрелками, копирование одним касанием" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/symbols-screen-2-ru.webp" alt="Стильный текст: имя жирным, курсивом и рукописным шрифтом" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/symbols-screen-3-ru.webp" alt="Клавиатура Symbols в другом приложении" width="540" height="1173" loading="lazy" decoding="async" class="screenshot" />
+      <div class="info-card">
+        <h2>Поиск по смыслу</h2>
+        <p>Напишите, что имеете в виду, например «готово», «деньги» или «уют», на любом языке, и Apple Intelligence подберёт подходящие символы прямо на устройстве. Открывайте поиск, стильный текст или каомодзи из Пункта управления, с экрана блокировки или кнопкой действия.</p>
       </div>
     </div>
   </section>
