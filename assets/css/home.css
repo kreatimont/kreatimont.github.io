@@ -38,6 +38,13 @@
   align-items: center;
 }
 
+.home-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
 .home-hero h1 {
   font-size: clamp(2.5rem, 6vw, 3.9rem);
   font-weight: 800;
@@ -167,11 +174,39 @@
 /* ─── About ────────────────────────────────────────────────────── */
 .home-about {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 56px;
-  align-items: start;
+  grid-template-columns: 300px 1fr;
+  gap: 40px 56px;
+  align-items: center;
 }
 
+.home-portrait {
+  width: 100%;
+  height: auto;
+  border-radius: 32px;
+}
+
+/* A link that sits inside a sentence, with the service's logo */
+.home-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 2px 12px 2px 9px;
+  border-radius: 980px;
+  background: var(--bg-alt);
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+.home-pill:hover {
+  background: color-mix(in srgb, var(--text) 12%, var(--bg));
+  text-decoration: none;
+}
+.home-pill svg { width: 13px; height: 13px; fill: currentColor; }
+
+.home-about-text p:last-child { margin-bottom: 0; }
 .home-about-text p {
   font-size: 1.05rem;
   line-height: 1.7;
@@ -181,6 +216,7 @@
 }
 
 .home-note {
+  grid-column: 1 / -1;
   padding: 26px;
   border-radius: 26px;
   background: var(--bg-alt);
@@ -208,7 +244,7 @@
   font-weight: 500;
   padding: 4px 12px;
   border-radius: 980px;
-  background: var(--bg-card);
+  background: color-mix(in srgb, var(--text) 8%, var(--bg-card));
 }
 
 .home-note > a { font-weight: 600; }
@@ -231,6 +267,7 @@
   .home-hero { padding: 48px 0 40px; }
   .home-hero-inner,
   .home-about { grid-template-columns: 1fr; gap: 40px; }
+  .home-portrait { max-width: 300px; }
   .home-screen { justify-self: start; rotate: -2deg; }
   .home-apps { grid-template-columns: 1fr; }
   .home section { padding: 56px 0; }
