@@ -129,30 +129,6 @@
 
   <!-- ─── My Clients ─── -->
   <url>
-    <loc>https://kreatimont.com/apps/my-clients/</loc>
-    <lastmod>2026-05-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/my-clients/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/my-clients/" />
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kreatimont.com/ru/apps/my-clients/</loc>
-    <lastmod>2026-05-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/my-clients/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/my-clients/" />
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://kreatimont.com/apps/my-clients/support.html</loc>
-    <lastmod>2026-05-24</lastmod>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://kreatimont.com/ru/apps/my-clients/support.html</loc>
-    <lastmod>2026-05-24</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
     <loc>https://kreatimont.com/apps/my-clients/privacy.html</loc>
     <lastmod>2026-05-24</lastmod>
     <priority>0.3</priority>
