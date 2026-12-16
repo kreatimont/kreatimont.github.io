@@ -63,7 +63,7 @@
   <!-- ─── Mapora ─── -->
   <url>
     <loc>https://kreatimont.com/apps/mapora/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/mapora/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/mapora/" />
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://kreatimont.com/it/apps/mapora/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/mapora/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/mapora/" />
@@ -81,7 +81,7 @@
   </url>
   <url>
     <loc>https://kreatimont.com/ru/apps/mapora/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/mapora/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://kreatimont.com/ru/apps/mapora/" />
@@ -90,22 +90,22 @@
   </url>
   <url>
     <loc>https://kreatimont.com/apps/mapora/support.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://kreatimont.com/ru/apps/mapora/support.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://kreatimont.com/apps/mapora/privacy.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://kreatimont.com/ru/apps/mapora/privacy.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.2</priority>
   </url>
 

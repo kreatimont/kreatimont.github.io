@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mapora: Travel Map &amp; Tracker</title>
-  <meta name="description" content="Light up every country you've visited on a 3D globe, import trips from your photos, track cities and regions, and play daily geography games. On iPhone and Android." />
+  <title>Mapora: Travel Map &amp; Countries Visited Tracker</title>
+  <meta name="description" content="Light up every country you've visited on a 3D globe, find old trips in your photos, and track cities and regions. A travel map for iPhone and Android." />
   <link rel="canonical" href="https://kreatimont.com/apps/mapora/" />
   <link rel="alternate" hreflang="en" href="https://kreatimont.com/apps/mapora/" />
   <link rel="alternate" hreflang="it" href="https://kreatimont.com/it/apps/mapora/" />
@@ -13,30 +13,30 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Alexandr Nadtoka" />
-  <meta property="og:title" content="Mapora: Travel Map &amp; Tracker" />
-  <meta property="og:description" content="Light up every country you've visited on a 3D globe, import trips from your photos, track cities and regions, and play daily geography games." />
+  <meta property="og:title" content="Mapora: your world, lit up" />
+  <meta property="og:description" content="A travel map for everywhere you've been. Spin the globe and tap your first country." />
   <meta property="og:url" content="https://kreatimont.com/apps/mapora/" />
-  <meta property="og:image" content="https://kreatimont.com/assets/images/apps/mapora-og.jpg?v=2" />
+  <meta property="og:image" content="https://kreatimont.com/assets/mapora/og.jpg" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="it_IT" />
   <meta property="og:locale:alternate" content="ru_RU" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mapora: Travel Map &amp; Tracker" />
-  <meta name="twitter:description" content="Light up every country you've visited on a 3D globe, import trips from your photos, track cities and regions, and play daily geography games." />
-  <meta name="twitter:image" content="https://kreatimont.com/assets/images/apps/mapora-og.jpg?v=2" />
+  <meta name="twitter:title" content="Mapora: your world, lit up" />
+  <meta name="twitter:description" content="A travel map for everywhere you've been. Spin the globe and tap your first country." />
+  <meta name="twitter:image" content="https://kreatimont.com/assets/mapora/og.jpg" />
   <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png" />
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#8fe3b4" />
+  <meta name="apple-itunes-app" content="app-id=6746750763" />
   <meta name="author" content="Alexandr Nadtoka" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Mapora" />
-  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/mapora/mapora.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -47,7 +47,7 @@
         "alternateName": "Mapora",
         "url": "https://kreatimont.com/apps/mapora/",
         "description": "A travel map for every country you've visited, with photo import, regions and daily geography games.",
-        "applicationCategory": "EducationalApplication",
+        "applicationCategory": "TravelApplication",
         "operatingSystem": "iOS, Android",
         "image": "/assets/images/apps/mapora.webp?v=2",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -65,164 +65,160 @@
     ]
   }
   </script>
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/mapora/js/d3-array.min.js" defer></script>
+  <script src="/assets/mapora/js/d3-geo.min.js" defer></script>
+  <script src="/assets/mapora/globe.js" defer></script>
 </head>
-<body class="app" style="--tint: #3f9a7c">
-  <a class="skip-link" href="#main-content">Skip to content</a>
+<body id="top">
+  <a class="skip" href="#photos">Skip to features</a>
 
-  <!-- Nav -->
-  <nav aria-label="Primary">
-    <div class="nav-inner">
-      <a class="nav-brand" href="/">Alexandr Nadtoka</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
-        <span class="nav-toggle-line"></span>
-        <span class="nav-toggle-line"></span>
-        <span class="nav-toggle-line"></span>
-      </button>
-      <ul class="nav-links" id="nav-menu">
-        <li><a href="/#apps">Apps</a></li>
-        <li><a href="/#about">About</a></li>
-        <li><a href="/#contact">Contact</a></li>
-        <li class="nav-langs"><a href="/it/apps/mapora/" lang="it" hreflang="it" class="lang-toggle" title="Italiano">IT</a><a href="/ru/apps/mapora/" lang="ru" hreflang="ru" class="lang-toggle" title="Русский">RU</a></li>
-      </ul>
-    </div>
-  </nav>
-  <a id="main-content" tabindex="-1"></a>
-
-  <!-- Breadcrumb -->
-  <div class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Home</a>
-      <span>/</span>
-      <a href="/#apps">Apps</a>
-      <span>/</span>
-      <span>Mapora</span>
+  <header class="nav">
+    <a class="brand" href="#top"><img src="/assets/images/apps/mapora.webp?v=2" alt="" width="40" height="40"><span>Mapora</span></a>
+    <nav aria-label="Sections">
+      <a href="#photos">Photos</a>
+      <a href="#regions">Regions</a>
+      <a href="#games">Games</a>
+      <a href="/#apps">All apps</a>
     </nav>
-  </div>
+    <div class="nav-end">
+      <a class="lang" href="/it/apps/mapora/" lang="it" hreflang="it" title="Italiano">IT</a>
+      <a class="lang" href="/ru/apps/mapora/" lang="ru" hreflang="ru" title="Русский">RU</a>
+      <a class="btn" href="#download">Get the app</a>
+    </div>
+  </header>
 
-  <div class="container">
-    <nav class="page-nav" aria-label="App sections">
-      <a href="index.html" class="active">Overview</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
-  </div>
+  <main>
+    <section class="hero">
+      <h1>Your world, lit up</h1>
+      <p class="lede">Mapora is a travel map for everywhere you've been. Try it: spin the globe and tap a country.</p>
+      <div class="badges">
+        <a href="https://apps.apple.com/app/id6746750763"><img src="/assets/mapora/badges/app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
+        <a href="https://play.google.com/store/apps/details?id=io.kreatimont.android.mapora"><img src="/assets/mapora/badges/google-play.svg" alt="Get it on Google Play" width="169" height="50"></a>
+      </div>
 
-  <div class="app-hero">
-    <div class="container">
-      <div class="app-hero-inner">
-        <div class="app-hero-icon">
-            <img src="/assets/images/apps/mapora.webp?v=2" alt="Mapora icon" width="256" height="256" decoding="async" />
-          </div>
-        <div class="app-hero-meta">
-          <h1>Mapora</h1>
-          <p class="app-hero-subtitle">Light up every country you've been to, then learn the rest of the world by playing.</p>
-          <p class="app-hero-note">For iPhone and Android. The Android version has the travel map, photo import, medals and the atlas, and is free. Games, shared maps and Mapora Pro are on iPhone for now.</p>
-          <div class="app-badges">
-            <a href="https://apps.apple.com/app/mapora/id6746750763" target="_blank" rel="noopener">
-              <img src="/assets/images/badges/app-store-en.svg" alt="Download on the App Store" height="48" />
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=io.kreatimont.android.mapora" target="_blank" rel="noopener">
-              <img src="/assets/images/badges/google-play-en.svg" alt="Get it on Google Play" height="48" />
-            </a>
-          </div>
+      <div class="planet" id="planet">
+        <p class="bubble" id="bubble" aria-live="polite">Hi, I'm Mapora! Where have you been?</p>
+        <canvas id="globe" aria-hidden="true"></canvas>
+        <svg class="face" id="face" viewBox="-180 -100 360 200" aria-hidden="true">
+          <g id="eyes">
+            <g class="open">
+              <g transform="translate(-80 0) rotate(10)"><ellipse rx="47" ry="66"/><ellipse class="glint" cx="17" cy="-33" rx="16" ry="18"/></g>
+              <g transform="translate(80 0) rotate(10)"><ellipse rx="47" ry="66"/><ellipse class="glint" cx="17" cy="-33" rx="16" ry="18"/></g>
+            </g>
+            <g class="happy"><path d="M-128 26Q-80-62-32 26"/><path d="M32 26Q80-62 128 26"/></g>
+          </g>
+        </svg>
+        <noscript><img class="planet-still" src="/assets/mapora/mascot-happy.webp" alt="Mapora, a little globe with a smile" width="320" height="320"></noscript>
+      </div>
+
+      <form class="picker" id="picker" hidden>
+        <label class="sr" for="place">Add a country by name</label>
+        <input id="place" list="places" placeholder="Type a country" autocomplete="off" enterkeyhint="done">
+        <datalist id="places"></datalist>
+        <button class="btn" type="submit">Light it up</button>
+        <button class="reset" type="reset" id="reset" hidden>Start over</button>
+      </form>
+    </section>
+
+    <section class="photos" id="photos">
+      <div class="intro">
+        <h2>Your photos remember the way</h2>
+        <p>Mapora reads the places and dates saved in your photos and finds the trips you forgot to write down. It all happens on your phone, and nothing goes on the map until you say yes.</p>
+      </div>
+      <div class="album">
+        <figure class="snap a"><img src="/assets/mapora/photos/machu-picchu.webp" alt="" width="520" height="693" loading="lazy"><figcaption>Machu Picchu, Peru</figcaption></figure>
+        <figure class="snap b"><img src="/assets/mapora/photos/skogafoss.webp" alt="" width="520" height="390" loading="lazy"><figcaption>Skógafoss, Iceland</figcaption></figure>
+        <div class="phone"><img src="/assets/mapora/screens/photos.webp" alt="Mapora's photo import: 11 countries found, with the number of photos and the date for each" width="660" height="1434" loading="lazy"></div>
+        <figure class="snap c"><img src="/assets/mapora/photos/seceda.webp" alt="" width="520" height="693" loading="lazy"><figcaption>Seceda, Italy</figcaption></figure>
+        <figure class="snap d"><img src="/assets/mapora/photos/mont-saint-michel.webp" alt="" width="520" height="693" loading="lazy"><figcaption>Mont-Saint-Michel, France</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="regions" id="regions">
+      <div class="panel">
+        <div class="phone"><img src="/assets/mapora/screens/italy.webp" alt="Map of Italy with 6 of its 20 regions lit up" width="660" height="1434" loading="lazy"></div>
+        <div class="intro">
+          <h2>Italy has 20 regions. How many have you seen?</h2>
+          <p>Add the cities you've visited and their regions fill in: provinces, prefectures, all the US states. Each country has medals to collect, and challenges like Route 66 or the Alps.</p>
         </div>
+        <div class="phone"><img src="/assets/mapora/screens/usa.webp" alt="Map of the United States with 14 states lit up" width="660" height="1434" loading="lazy"></div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <section class="app-gallery" aria-label="Screenshots">
-    <div class="container">
-      <div class="screenshots-row">
-        <img src="/assets/images/apps/mapora-screen-1.webp?v=3" alt="A 3D globe with 26 visited countries lit up" width="540" height="1174" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/mapora-screen-2.webp?v=3" alt="Photo import that found 11 countries in the photo library" width="540" height="1174" decoding="async" class="screenshot" />
-        <img src="/assets/images/apps/mapora-screen-3.webp?v=3" alt="Games screen with the daily Guess the Flag challenge" width="540" height="1174" decoding="async" class="screenshot" />
+    <section class="plan">
+      <div class="chat" aria-hidden="true">
+        <p class="bubble me">Two weeks in Japan and Korea</p>
+        <img src="/assets/mapora/mascot-up-right.webp" alt="" width="320" height="320" loading="lazy">
       </div>
-    </div>
-  </section>
+      <div class="intro">
+        <h2>Say where, get a plan</h2>
+        <p>Describe your next trip in a few words and Apple Intelligence drafts the cities, nights and sights. Then plan each day, see the route on a map, and count down with a widget.</p>
+        <p class="note">On iPhones that support Apple Intelligence.</p>
+      </div>
+    </section>
 
-  <section class="app-about">
-    <div class="container">
-      <h2>A travel map for everywhere you've been</h2>
-      <p>
-        Watch the countries you've visited light up on a 3D globe. Go down to cities, regions and US states, let your photo library fill in the trips you forgot, and learn the rest of the world with daily geography games.
-      </p>
-      <p>
-        Mapora, the little globe buddy, guides you through the app and cheers you on in every game.
-      </p>
-    </div>
-  </section>
+    <section class="games" id="games">
+      <div class="phone"><img src="/assets/mapora/screens/games.webp" alt="Games screen with a daily Guess the Flag challenge and quick play games" width="660" height="1434" loading="lazy"></div>
+      <div class="intro">
+        <h2>Nine games for the days at home</h2>
+        <ul class="game-list">
+          <li>Flags</li><li>Capitals</li><li>Outlines</li><li>Where am I?</li><li>Bigger or Smaller</li>
+          <li>City Population Battle</li><li>City &amp; Country</li><li>Match 4×4</li><li>Timezones</li>
+        </ul>
+        <p>There's a new challenge every day, and a streak to keep. Where am I? drops you into a 360° panorama and lets you work out the rest.</p>
+        <p class="note">Games are on iPhone for now.</p>
+      </div>
+    </section>
 
-  <section class="app-features">
-    <div class="container">
-      <div class="app-panel">
-        <h2>What's Inside</h2>
-              <p>Track your travels and play your way around the world.</p>
-        <dl class="features">
-          <div>
-            <dt>Your World, Lit Up</dt>
-            <dd>Mark visited countries and your wishlist on a 3D globe or a flat map. See how many countries and continents you've seen, and add the year of each trip.</dd>
-          </div>
-          <div>
-            <dt>Import From Photos</dt>
-            <dd>Mapora reads your photos' geotags on your phone and finds the countries and cities you've visited, with dates. Nothing is uploaded, and nothing is added until you say yes.</dd>
-          </div>
-          <div>
-            <dt>Beyond Countries</dt>
-            <dd>Track every city you visit. Regions and provinces fill in from your cities, every US state you've seen is colored on the map, and regions and cities show their coats of arms.</dd>
-          </div>
-          <div>
-            <dt>9 Geography Games</dt>
-            <dd>Flags, capitals, country outlines, Where am I? with 360° panoramas, Bigger or Smaller, City Population Battle, Match 4×4, timezones and more. Plus a daily challenge, streaks, XP and achievements. On iPhone.</dd>
-          </div>
-          <div>
-            <dt>Medals &amp; Challenges</dt>
-            <dd>Earn medals for the regions of every country and take on challenges like Route 66 and the Alps.</dd>
-          </div>
-          <div>
-            <dt>World Atlas</dt>
-            <dd>Every country with its flag, capital, population, region, photos and maps. On iPhone, create your own maps and share them with friends by QR code.</dd>
-          </div>
-        </dl>
+    <section class="atlas">
+      <div class="intro">
+        <h2>Look it up before you land</h2>
+        <p>Every country has its own page with the flag, capital, regions, maps and photos. You also get the local time compared with home, and whether your charger will fit.</p>
       </div>
-    </div>
-  </section>
+      <div class="phone"><img src="/assets/mapora/screens/atlas.webp" alt="Mapora's page for Japan with its outline, flag and satellite photo" width="660" height="1434" loading="lazy"></div>
+    </section>
 
-  <section class="app-info">
-    <div class="container">
-      <div class="info-card">
-        <h2>Free to start</h2>
-        <p>Countries, games and the atlas are free. On iPhone, Mapora Pro is an optional subscription for unlimited cities, importing every city from your photos at once, and unlimited shared maps. The Android version is free, with no subscription.</p>
+    <section class="facts" aria-label="Privacy, price and platforms">
+      <div>
+        <h3>No account</h3>
+        <p>Your map stays on your phone and your photos are never uploaded. Mapora has no ads. It uses anonymous analytics and crash reports.</p>
+        <a href="privacy.html">Read the privacy policy</a>
       </div>
-      <div class="info-card">
-        <h2>Your trips stay on your phone</h2>
-        <p>No account. Your photos are scanned on your device and never uploaded, and your map stays on your phone. Mapora uses anonymous analytics and crash reports to improve the app.</p>
-        <a href="privacy.html" class="btn btn-secondary">Read Full Privacy Policy</a>
+      <div>
+        <h3>Free to start</h3>
+        <p>Countries and the atlas are free, and so are the games on iPhone. Mapora Pro is an optional subscription with unlimited cities, all your photo cities in one go and every share card. On iPhone it also includes all your trips and unlimited shared maps.</p>
       </div>
-      <div class="info-card">
-        <h2>Built with</h2>
-        <div class="tech-list">
-          <span class="tech-pill">Swift</span>
-          <span class="tech-pill">SwiftUI</span>
-          <span class="tech-pill">MapKit</span>
-          <span class="tech-pill">RealityKit</span>
-          <span class="tech-pill">PhotoKit</span>
-          <span class="tech-pill">RevenueCat</span>
-          <span class="tech-pill">Firebase</span>
-          <span class="tech-pill">Kotlin</span>
-          <span class="tech-pill">Jetpack Compose</span>
-          <span class="tech-pill">Google Maps</span>
-        </div>
+      <div>
+        <h3>iPhone and Android</h3>
+        <p>The map, photo import, medals and atlas are on both. Games, trips and maps you share by QR code are on iPhone for now.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
+    <section class="maker">
+      <img src="/assets/images/alex.webp" alt="Alex, the developer of Mapora" width="720" height="900" loading="lazy">
+      <div class="intro">
+        <h2>Hi, I'm Alex</h2>
+        <p>I make Mapora on my own. When I'm not coding I'm out exploring new places, which is probably why maps keep sneaking into my apps.</p>
+        <p>Found a bug, or missing something? <a href="mailto:support@kreatimont.com">Write to me</a>. Or have a look at <a href="/#apps">my other apps</a>.</p>
+      </div>
+    </section>
+
+    <section class="download" id="download">
+      <img src="/assets/mapora/mascot-happy.webp" alt="" width="320" height="320" loading="lazy">
+      <h2>So, where have you been?</h2>
+      <div class="badges">
+        <a href="https://apps.apple.com/app/id6746750763"><img src="/assets/mapora/badges/app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
+        <a href="https://play.google.com/store/apps/details?id=io.kreatimont.android.mapora"><img src="/assets/mapora/badges/google-play.svg" alt="Get it on Google Play" width="169" height="50"></a>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <div class="footer-inner">
-      <span>&copy; 2026 Alexandr Nadtoka. All rights reserved.</span>
-    </div>
+    <span>© 2026 <a href="/">Alexandr Nadtoka</a></span>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
   </footer>
-
 </body>
 </html>
