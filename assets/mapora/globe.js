@@ -30,7 +30,6 @@
   const OCEAN = ["#f6fbff", "#d9e8f5"], LAND = [195, 220, 241], VISITED = [47, 194, 124];
 
   const projection = d3.geoOrthographic().clipAngle(90).precision(.4).rotate([-12, -34]);
-  const path = d3.geoPath(projection, ctx);
   let R = 0, world = [], tapped = false, dirty = true, visible = true, flight = null, ripple = null, spin = [0, 0];
   const lit = new Map();      // place -> when it was lit
   const fading = new Map();   // place -> when it was switched off
@@ -40,14 +39,49 @@
 
   function resize() {
     const size = canvas.clientWidth, dpr = Math.min(devicePixelRatio || 1, 2);
+    const pixels = Math.round(size * dpr);
+    if (!size || (canvas.width === pixels && R === size / 2)) return;
     R = size / 2;
-    canvas.width = canvas.height = Math.round(size * dpr);
+    canvas.width = canvas.height = pixels;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     projection.translate([R, R]).scale(R);
-    dirty = true;
+    draw(performance.now());   // resizing clears the canvas; waiting for the next frame would show it empty
+  }
+
+  // Countries are drawn here rather than with d3.geoPath: its horizon clipping has to guess which side of a ring is
+  // inside, and a wrong guess fills the whole globe for a frame. Here points beyond the horizon slide to the globe's
+  // edge, so a shape can only get thinner as it turns away.
+  const unit = ([lon, lat]) => {
+    const l = lon * Math.PI / 180, f = lat * Math.PI / 180;
+    return [Math.cos(f) * Math.cos(l), Math.cos(f) * Math.sin(l), Math.sin(f)];
+  };
+  let east, north, toward;
+  function aim() {
+    const [l, p] = projection.rotate(), a = -l * Math.PI / 180, b = -p * Math.PI / 180;
+    east = [-Math.sin(a), Math.cos(a), 0];
+    north = [-Math.sin(b) * Math.cos(a), -Math.sin(b) * Math.sin(a), Math.cos(b)];
+    toward = [Math.cos(b) * Math.cos(a), Math.cos(b) * Math.sin(a), Math.sin(b)];
+  }
+  function trace(place) {
+    for (const ring of place.rings) {
+      let seen = false;
+      for (let i = 0; i < ring.length && !seen; i += 3)
+        seen = ring[i] * toward[0] + ring[i + 1] * toward[1] + ring[i + 2] * toward[2] > 0;
+      if (!seen) continue;
+      for (let i = 0; i < ring.length; i += 3) {
+        let x = ring[i] * east[0] + ring[i + 1] * east[1], y = ring[i] * north[0] + ring[i + 1] * north[1] + ring[i + 2] * north[2];
+        if (ring[i] * toward[0] + ring[i + 1] * toward[1] + ring[i + 2] * toward[2] < 0) {
+          const d = Math.hypot(x, y) || 1;
+          x /= d; y /= d;
+        }
+        if (i) ctx.lineTo(R + x * R, R - y * R); else ctx.moveTo(R + x * R, R - y * R);
+      }
+      ctx.closePath();
+    }
   }
 
   function draw(now) {
+    aim();
     const g = ctx.createRadialGradient(R, R * .7, R * .2, R, R, R);
     g.addColorStop(0, OCEAN[0]); g.addColorStop(.7, OCEAN[0]); g.addColorStop(1, OCEAN[1]);
     ctx.fillStyle = g;
@@ -58,13 +92,13 @@
     ctx.beginPath();
     for (const p of world) {
       if (d3.geoDistance(center, p.center) > Math.PI / 2 + p.reach) continue;
-      if (lit.has(p) || fading.has(p)) colored.push(p); else path(p.shape);
+      if (lit.has(p) || fading.has(p)) colored.push(p); else trace(p);
     }
     ctx.fillStyle = mix(0); ctx.fill(); ctx.stroke();
     for (const p of colored) {
       const k = lit.has(p) ? ease((now - lit.get(p)) / 500) : 1 - ease((now - fading.get(p)) / 300);
       ctx.fillStyle = mix(k);
-      ctx.beginPath(); path(p.shape); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); trace(p); ctx.fill(); ctx.stroke();
       if (p.reach < .012 && d3.geoDistance(center, p.center) < Math.PI / 2) {   // a speck needs a dot to be seen
         const [x, y] = projection(p.center);
         ctx.beginPath(); ctx.arc(x, y, 4, 0, 7); ctx.fill();
@@ -182,6 +216,13 @@
 
   // ---- Typing a name
   const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
+  // Safari's suggestion list takes the first Enter for itself; a full name doesn't need it
+  input.addEventListener("keydown", e => {
+    const q = plain(input.value);
+    if (e.key !== "Enter" || e.isComposing || !world.some(p => p.n && (plain(p.n) === q || plain(p.en) === q))) return;
+    e.preventDefault();
+    picker.requestSubmit();
+  });
   picker.addEventListener("submit", e => {
     e.preventDefault();
     const q = plain(input.value);
@@ -206,7 +247,7 @@
   // ---- Start
   new ResizeObserver(resize).observe(canvas);
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(planet);
-  resize(); draw(0);
+  resize();
   const load = async name => (await fetch(`/assets/mapora/data/${name}.json`)).json();
   const [places, names] = await Promise.all([load("world"), lang === "en" ? {} : load(`names-${lang}`)]);
   world = places.map(({ id, n: en, g }) => {
@@ -217,7 +258,8 @@
     const center = d3.geoCentroid({ type: "Polygon", coordinates: main });
     let reach = 0;
     for (const poly of g) for (const c of poly[0]) reach = Math.max(reach, d3.geoDistance(center, c));
-    return { id, n, en, shape, center, reach };
+    const rings = g.flat().map(ring => Float64Array.from(ring.flatMap(unit)));
+    return { id, n, en, shape, rings, center, reach };
   });
   $("places").append(...world.filter(p => p.n).sort((a, b) => a.n.localeCompare(b.n, lang)).map(p => new Option(p.n, p.n)));
   picker.hidden = false;
